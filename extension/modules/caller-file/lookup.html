@@ -1,0 +1,36 @@
+<!doctype html>
+<!--
+  Lumod — Fiche appelant : page ouverte par le lien du softphone (recherche du dossier).
+  @author Renaud Godefroid <renaud.godefroid.pro@outlook.com>
+  @copyright © 2026 Renaud Godefroid
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<html lang="fr" data-author="Renaud Godefroid <renaud.godefroid.pro@outlook.com>">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title data-i18n="mod_callerFile_name">Lumod</title>
+  <link rel="icon" href="../../icons/lumod-on-32.png">
+  <link rel="stylesheet" href="../../core/ui/base.css">
+  <link rel="stylesheet" href="../../core/ui/pages.css">
+  <script type="module" src="lookup.js"></script>
+</head>
+<body class="lookup">
+  <div class="lk-shell">
+    <header class="lk-brand">
+      <img src="../../icons/lumod.svg" alt="" width="28" height="28">
+      <span data-i18n="extName">Lumod</span>
+      <span class="lk-brand__sep" aria-hidden="true">·</span>
+      <span class="muted" data-i18n="mod_callerFile_name"></span>
+    </header>
+    <main id="app" class="card lk-card lk-card--center" tabindex="-1" aria-live="polite" aria-busy="true"></main>
+    <footer class="lk-foot">
+      <a href="../../pages/legal.html" data-i18n="popup_privacy"></a>
+      <span aria-hidden="true">·</span>
+      <a href="../../pages/options.html#mod-caller-file" data-i18n="popup_options"></a>
+    </footer>
+  </div>
+</body>
+</html>

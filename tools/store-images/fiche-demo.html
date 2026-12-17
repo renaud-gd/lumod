@@ -1,0 +1,44 @@
+<!doctype html>
+<!--
+  Lumod — page de démonstration (outil de développement, non livré) : fiche patient FICTIVE dans le style
+  d'OrthoADVANCE, pour la capture « 1-fiche-patient » du Chrome Web Store. Lumod y ajoute ses vrais éléments
+  (bandeau Vigilance clinique, bouton Copier, boutons d'appel). Aucune donnée réelle : à modifier ici seulement.
+  @author Renaud Godefroid <renaud.godefroid.pro@outlook.com>
+  © 2026 Renaud Godefroid — licence AGPL-3.0-or-later (voir LICENSE).
+-->
+<html lang="fr"><head><meta charset="utf-8"><title>Dossier patient - Clinique</title>
+<style>
+  body{margin:0;font:15px/1.5 "Helvetica Neue",Arial,sans-serif;background:#edf1f4;color:#1f2a30}
+  .top{display:flex;gap:14px;align-items:center;height:46px;padding:0 18px;background:#34495e;color:#fff}
+  .top b{font-size:15px}.top span{color:#cfd8de;font-size:14px}
+  #profile-top-bar{display:flex;gap:18px;align-items:center;height:50px;padding:0 18px;color:#fff}
+  .user-color-vert{background:#2e9160}
+  .user-title{font-size:18px;font-weight:bold;color:#fff;text-decoration:none}
+  #profile-top-bar-age a{color:#fff;text-decoration:none;margin-right:4px;font-size:16px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px}
+  .card{background:#fff;border-radius:8px;padding:14px 18px 16px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+  .card h3{margin:2px 0 10px;font-size:13px;letter-spacing:.06em;color:#4a5960}
+  .row{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid #e6ebee;font-size:14px}
+  .row>span:first-child{color:#5b6b72}
+  .label-danger{background:#d32f2f;color:#fff;padding:1px 7px;border-radius:2px;margin-left:4px;font-size:12px}
+  .hidden{display:none}
+</style></head>
+<body>
+  <div class="top"><b>Logiciel du cabinet</b><span>Agenda · Patients · Clinique</span></div>
+  <oa-user-profile-top><div id="profile-top-bar" class="user-color-vert">
+    <a class="user-title" href="#!/users/301/profile">Mme Léa EXEMPLE</a>
+    <span id="profile-top-bar-age"><a href="#!/users/301/edit"><enumerate-value><i class="fa fa-venus">♀</i></enumerate-value></a><a href="#!/users/301/edit">10 ans et 9 mois (9 Janvier 2016)</a></span>
+  </div></oa-user-profile-top>
+  <div class="cols">
+    <div class="card"><h3>COORDONNÉES</h3>
+      <div class="row"><span>Portable</span><span>0470 12 34 56</span></div>
+      <div class="row"><span>Téléphone parent</span><span>071 00 00 00</span></div>
+      <div class="row"><span>Adresse</span><span>Rue de l'Exemple 1, 1000 Ville</span></div>
+    </div>
+    <div class="card"><h3>SUIVI CLINIQUE</h3>
+      <div class="row"><span>Traitement</span><span>Aligneurs</span></div>
+      <div class="row"><span>Prochain rendez-vous</span><span>{{RDV}}</span></div>
+      <div class="row"><span>Alertes cliniques</span><span><oa-user-profile-clinique-display-alerts><div class="clinic-alerts"><span class="label label-danger">Allergie latex</span><span class="label label-danger">Anticoagulants</span></div><div class="hidden">Aucune alerte clinique</div></oa-user-profile-clinique-display-alerts></span></div>
+    </div>
+  </div>
+</body></html>

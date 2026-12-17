@@ -1,0 +1,55 @@
+<!doctype html>
+<!--
+  Lumod — modèle des captures du Chrome Web Store (1280 × 800), outil de développement, non livré.
+  Titre, sous-titre et capture réelle de Lumod dans une fenêtre de navigateur ; rempli par
+  tools/store-images.mjs ({{…}}). Textes à modifier dans ce script ; puis « npm run store-images ».
+  @author Renaud Godefroid <renaud.godefroid.pro@outlook.com>
+  © 2026 Renaud Godefroid — licence AGPL-3.0-or-later (voir LICENSE).
+-->
+<html lang="fr"><head><meta charset="utf-8"><title>Capture Lumod</title>
+<style>
+  :root{--ink:#0d2f37;--ink-2:#3e5d65;--brand:#0f798c;--brand-2:#16a3a6;--mint:#44d59e}
+  html,body{margin:0;width:1280px;height:800px;overflow:hidden}
+  body{position:relative;font-family:-apple-system,"SF Pro Display","Inter","Segoe UI","Helvetica Neue",Arial,sans-serif;color:var(--ink);
+    background:radial-gradient(1200px 620px at 100% 0%,#d5eef0 0%,rgba(213,238,240,0) 60%),
+               radial-gradient(900px 520px at 0% 100%,#e2f5ec 0%,rgba(226,245,236,0) 60%),#f5fafb;-webkit-font-smoothing:antialiased}
+  /* Formes discrètes aux couleurs de Lumod */
+  .blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55}
+  .b1{width:420px;height:420px;right:-140px;top:-170px;background:linear-gradient(135deg,#bfe6ea,#e7f6f7)}
+  .b2{width:300px;height:300px;left:-120px;bottom:-140px;background:linear-gradient(135deg,#cdeedf,#eef9f4)}
+  header{position:absolute;left:0;right:0;top:46px;text-align:center;padding:0 80px}
+  .brand{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 8px;border-radius:999px;background:#fff;
+    box-shadow:0 1px 2px rgba(13,47,55,.06),0 4px 14px rgba(13,47,55,.06);font-weight:650;font-size:15px;color:var(--brand)}
+  .brand img{width:26px;height:26px}
+  .brand .sep{color:#9fb6bb;font-weight:400}.brand .feat{color:var(--ink-2);font-weight:550}
+  h1{margin:18px 0 0;font-size:40px;line-height:1.12;font-weight:760;letter-spacing:-.018em}
+  h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  p.sub{margin:12px auto 0;max-width:1060px;font-size:18.5px;line-height:1.45;color:var(--ink-2)}
+  .win{position:absolute;left:50%;top:{{TOP}}px;width:{{W}}px;transform:translateX(-50%);border-radius:14px;overflow:hidden;background:#fff;
+    box-shadow:0 0 0 1px rgba(13,47,55,.08),0 24px 60px -12px rgba(13,47,55,.28),0 8px 20px -8px rgba(13,47,55,.18)}
+  .bar{display:flex;align-items:center;gap:8px;height:38px;padding:0 14px;background:linear-gradient(#f7f9fa,#eef2f4);border-bottom:1px solid #e1e8ea}
+  .dot{width:11px;height:11px;border-radius:50%}.d1{background:#ff5f57}.d2{background:#febc2e}.d3{background:#28c840}
+  .url{flex:1;max-width:520px;margin:0 auto;height:24px;border-radius:7px;background:#fff;border:1px solid #e1e8ea;display:flex;align-items:center;
+    justify-content:center;gap:7px;font-size:12.5px;color:#5a6f75}
+  .url img{width:14px;height:14px}
+  .shot{display:block;width:100%}
+  .chips{position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:center;gap:10px;z-index:2}
+  .chip{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.94);
+    box-shadow:0 0 0 1px rgba(13,47,55,.07),0 6px 18px rgba(13,47,55,.12);font-size:14px;font-weight:600;color:var(--ink)}
+  .chip i{width:18px;height:18px;border-radius:50%;background:var(--mint);display:grid;place-items:center}
+  .chip i::after{content:"";width:8px;height:4px;border:2px solid #fff;border-top:0;border-right:0;transform:translateY(-1px) rotate(-45deg)}
+  .fade{position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(rgba(245,250,251,0),#f5fafb 80%);z-index:1}
+</style></head>
+<body>
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <header>
+    <div class="brand"><img src="{{LOGO}}" alt="">Lumod<span class="sep">·</span><span class="feat">{{FEATURE}}</span></div>
+    <h1>{{TITLE}}</h1>
+    <p class="sub">{{SUB}}</p>
+  </header>
+  <div class="win">
+    <div class="bar"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+      <div class="url"><img src="{{LOGO}}" alt="">{{URL}}</div><span style="width:49px"></span></div>
+    <img class="shot" src="{{SHOT}}" alt="">
+  </div>
+</body></html>

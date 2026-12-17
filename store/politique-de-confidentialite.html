@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumod — Politique de confidentialité</title>
+<meta name="author" content="Renaud Godefroid">
+<style>
+  :root { --text:#13242b; --muted:#56666c; --bg:#f4f8f9; --card:#fff; --brand:#1f7a8c; --border:#dbe5e8; }
+  @media (prefers-color-scheme: dark) { :root { --text:#e6f0f2; --muted:#a3b3b8; --bg:#0e171b; --card:#152126; --brand:#5cc3d3; --border:#2a3d44; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 48px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; } h2 { font-size:1.15rem; margin:1.6em 0 .4em; color:var(--brand); }
+  p.meta { color:var(--muted); margin:0 0 1em; } ul { padding-left:1.2em; } li { margin:.3em 0; }
+  nav { margin-bottom:16px; font-size:.95rem; } a { color:var(--brand); }
+  hr { border:0; border-top:1px solid var(--border); margin:40px 0; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#fr">Français</a> · <a href="#en">English</a></nav>
+<div class="card">
+<section id="fr" lang="fr">
+<h1>Lumod — Politique de confidentialité</h1>
+<p class="meta">Version 4.0.0 · mise à jour le 17 décembre 2026</p>
+<p>Lumod est une extension Chrome indépendante, compatible avec OrthoADVANCE. Elle n'est ni éditée ni approuvée par l'éditeur d'OrthoADVANCE. Lumod fonctionne uniquement dans le navigateur Chrome de l'utilisateur : elle n'a ni serveur, ni compte propre, ni télémétrie, ni publicité. Elle inclut deux bibliothèques libres (licence MIT), qui fonctionnent dans l'extension sans rien télécharger ni envoyer : la base de numéros de téléphone libphonenumber-js et Mailcheck, qui repère les fautes de frappe dans les adresses e-mail.</p>
+
+<h2>Données lues</h2>
+<ul>
+<li>Pages OrthoADVANCE des adresses configurées par l'utilisateur, et seulement celles-là : numéros de téléphone affichés (pour placer le bouton d'appel) ; nom et date de naissance du patient affichés dans le bandeau, au moment d'un clic sur « Copier » ; alertes cliniques déjà affichées par OrthoADVANCE (pour les mettre en évidence). Aucun texte libre n'est analysé.</li>
+<li>Résultats de recherche OrthoADVANCE, quand un appel arrive (lien du logiciel de téléphonie) ou lors d'une recherche manuelle, y compris par nom ou date de naissance tapés dans Lumod (page de l'appelant ou pop-up).</li>
+<li>Patients du jour (nom, âge, heure du rendez-vous), à l'ouverture de la fenêtre de Lumod, si ce réglage est activé. Jamais les observations ni les commentaires. Rien n'est conservé.</li>
+<li>Si l'utilisateur active « Coller proprement les numéros » (désactivé par défaut) : le numéro qu'il colle dans un champ téléphone d'OrthoADVANCE, pour le remettre en forme dans ce champ. Il n'est ni conservé ni envoyé.</li>
+<li>Si l'utilisateur active « Repérer les fautes de frappe dans les e-mails » sur son poste (désactivé par défaut) : l'adresse e-mail qu'il est en train de taper dans une fiche d'OrthoADVANCE, pour proposer la fin du domaine ou une correction sous le champ. Elle n'est ni conservée ni envoyée.</li>
+</ul>
+
+<h2>Données conservées</h2>
+<ul>
+<li>Réglages de l'extension et adresses OrthoADVANCE du cabinet, dans le stockage de Chrome. Si la synchronisation Chrome est activée, Chrome les recopie sur les ordinateurs connectés au même compte Google. Ils ne contiennent aucune donnée de patient.</li>
+<li>Sur l'ordinateur uniquement (jamais synchronisés) : numéro de poste téléphonique interne, mode de débogage, réglage de repérage des fautes dans les e-mails, derniers numéros appelés avec la fonction d'appel rapide (effaçables à tout moment, historique désactivable).</li>
+<li>Le nom, la date de naissance et les alertes cliniques d'un patient ne sont jamais enregistrés, synchronisés, journalisés ni exportés.</li>
+</ul>
+
+<h2>Données transmises</h2>
+<ul>
+<li>Uniquement à OrthoADVANCE, le service que l'utilisateur utilise déjà, avec sa session ouverte : recherche du numéro de l'appelant (ou du nom ou de la date de naissance que l'utilisateur tape dans Lumod : page de l'appelant ou pop-up), et, si l'utilisateur l'active, rappel téléphonique (numéro de l'appelant et numéro de poste).</li>
+<li>Rien n'est transmis à l'auteur de l'extension ni à un tiers. Aucune donnée n'est vendue ni utilisée à d'autres fins que les fonctions décrites ici. La synchronisation des réglages est assurée par Chrome lui-même, avec le compte Google de l'utilisateur.</li>
+</ul>
+
+<h2>Diagnostic de dépannage</h2>
+<p>Créé uniquement sur demande de l'utilisateur. Il décrit la structure de la page (balises), chaque lettre et chaque chiffre étant remplacés ; il est placé dans le presse-papiers et n'est envoyé nulle part.</p>
+
+<h2>Contact</h2>
+<p>Renaud Godefroid — <a href="mailto:renaud.godefroid.pro@outlook.com">renaud.godefroid.pro@outlook.com</a><br>© 2026 Renaud Godefroid. Tous droits réservés.</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Lumod — Privacy policy</h1>
+<p class="meta">Version 4.0.0 · updated 17 December 2026</p>
+<p>Lumod is an independent Chrome extension compatible with OrthoADVANCE. It is neither published nor endorsed by the publisher of OrthoADVANCE. Lumod runs only in the user's Chrome browser: it has no server, no account of its own, no telemetry and no advertising. It includes two open-source libraries (MIT licence), which run inside the extension without downloading or sending anything: the libphonenumber-js phone number library and Mailcheck, which spots typos in e-mail addresses.</p>
+
+<h2>Data read</h2>
+<ul>
+<li>OrthoADVANCE pages at the addresses configured by the user, and only those: phone numbers shown (to place the call button); the patient's name and date of birth shown in the header, when “Copy” is clicked; clinical alerts already shown by OrthoADVANCE (to highlight them). No free text is analysed.</li>
+<li>OrthoADVANCE search results, when a call comes in (link from the phone software) or during a manual search, including by name or date of birth typed in Lumod (caller page or popup).</li>
+<li>Today's patients (name, age, appointment time), when the Lumod window opens, if that setting is on. Never the appointment notes or comments. Nothing is kept.</li>
+<li>If the user turns on “Paste numbers cleanly” (off by default): the number the user pastes into an OrthoADVANCE phone field, to reformat it in that field. It is neither stored nor sent.</li>
+<li>If the user turns on “Spot typos in e-mail addresses” on their computer (off by default): the e-mail address being typed into an OrthoADVANCE record, to suggest the end of the domain or a fix below the field. It is neither stored nor sent.</li>
+</ul>
+
+<h2>Data stored</h2>
+<ul>
+<li>Extension settings and the practice's OrthoADVANCE addresses, in Chrome storage. If Chrome sync is on, Chrome copies them to computers signed in to the same Google account. They contain no patient data.</li>
+<li>On the computer only (never synced): internal phone extension number, debug mode, e-mail typo setting, last numbers called with the quick-call feature (can be cleared at any time; history can be turned off).</li>
+<li>A patient's name, date of birth and clinical alerts are never stored, synced, logged or exported.</li>
+</ul>
+
+<h2>Data transmitted</h2>
+<ul>
+<li>Only to OrthoADVANCE, the service the user already uses, with the user's open session: search for the caller's number (or for the name or date of birth the user types in Lumod: caller page or popup) and, if the user enables it, the phone callback (caller's number and extension number).</li>
+<li>Nothing is sent to the author of the extension or to any third party. No data is sold or used for any purpose other than the features described here. Settings sync is handled by Chrome itself, with the user's Google account.</li>
+</ul>
+
+<h2>Troubleshooting diagnostic</h2>
+<p>Created only at the user's request. It describes the page structure (tags), with every letter and digit replaced; it is placed on the clipboard and sent nowhere.</p>
+
+<h2>Contact</h2>
+<p>Renaud Godefroid — <a href="mailto:renaud.godefroid.pro@outlook.com">renaud.godefroid.pro@outlook.com</a><br>© 2026 Renaud Godefroid. All rights reserved.</p>
+</section>
+</div>
+</main>
+</body>
+</html>

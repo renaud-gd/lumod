@@ -1,0 +1,70 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extName__",
+  "description": "__MSG_extDescription__",
+  "default_locale": "fr",
+  "version": "4.0.0",
+  "minimum_chrome_version": "111",
+  "author": "Renaud Godefroid <renaud.godefroid.pro@outlook.com>",
+  "icons": {
+    "16": "icons/lumod-on-16.png",
+    "32": "icons/lumod-on-32.png",
+    "48": "icons/lumod-on-48.png",
+    "128": "icons/lumod-on-128.png"
+  },
+  "action": {
+    "default_title": "__MSG_extName__",
+    "default_popup": "pages/popup.html",
+    "default_icon": {
+      "16": "icons/lumod-on-16.png",
+      "32": "icons/lumod-on-32.png",
+      "48": "icons/lumod-on-48.png",
+      "128": "icons/lumod-on-128.png"
+    }
+  },
+  "options_ui": {
+    "page": "pages/options.html",
+    "open_in_tab": true
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*.orthoadvance.com/*",
+    "https://appelant.lumod/*",
+    "http://appelant.lumod/*",
+    "https://fiche-appelant.test/*",
+    "http://fiche-appelant.test/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "modules/caller-file/lookup.html"
+      ],
+      "matches": [
+        "https://appelant.lumod/*",
+        "http://appelant.lumod/*",
+        "https://fiche-appelant.test/*",
+        "http://fiche-appelant.test/*"
+      ]
+    }
+  ],
+  "commands": {
+    "quick-call-selection": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "__MSG_mod_quickCall_cmd__"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

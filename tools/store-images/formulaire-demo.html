@@ -1,0 +1,38 @@
+<!doctype html>
+<!--
+  Lumod — page de démonstration (outil de développement, non livré) : formulaire « Ajouter un patient » FICTIF dans
+  le style d'OrthoADVANCE, pour la capture « 4-saisie » du Chrome Web Store. Lumod y ajoute ses vrais éléments
+  (complétion de l'e-mail). Aucune donnée réelle : à modifier ici seulement.
+  @author Renaud Godefroid <renaud.godefroid.pro@outlook.com>
+  © 2026 Renaud Godefroid — licence AGPL-3.0-or-later (voir LICENSE).
+-->
+<html lang="fr"><head><meta charset="utf-8"><title>Ajouter un patient</title>
+<style>
+  body{margin:0;font:15px/1.5 "Helvetica Neue",Arial,sans-serif;background:#edf1f4;color:#1f2a30}
+  .top{display:flex;gap:14px;align-items:center;height:46px;padding:0 18px;background:#34495e;color:#fff}
+  .top b{font-size:15px}.top span{color:#cfd8de;font-size:14px}
+  h2{margin:20px 22px 0;font-size:20px;color:#2b3a41}
+  .card{background:#fff;border-radius:8px;margin:14px 22px;padding:18px 22px 22px;box-shadow:0 1px 2px rgba(0,0,0,.06);display:grid;grid-template-columns:1fr 1fr;gap:6px 26px}
+  .form-group{margin:6px 0}
+  .control-label{display:block;font-size:13px;font-weight:bold;color:#4a5960;margin-bottom:4px}
+  input,select{box-sizing:border-box;height:34px;border:1px solid #c9d3d8;border-radius:4px;padding:0 10px;font:14px "Helvetica Neue",Arial,sans-serif;color:#1f2a30;background:#fff}
+  input{width:100%}
+  .input-group{display:flex}.input-group select{width:64px;border-radius:4px 0 0 4px;border-right:0}.input-group input{border-radius:0 4px 4px 0}
+  input:focus{outline:none;border-color:#66afe9;box-shadow:0 0 0 3px rgba(102,175,233,.25)}
+  .actions{grid-column:1/-1;display:flex;justify-content:flex-end;gap:10px;margin-top:10px}
+  .btn{height:34px;padding:0 16px;border-radius:4px;border:1px solid #c9d3d8;background:#fff;font:600 14px "Helvetica Neue",Arial,sans-serif}
+  .btn-primary{background:#2e9160;border-color:#2e9160;color:#fff}
+</style></head>
+<body>
+  <div class="top"><b>Logiciel du cabinet</b><span>Agenda · Patients · Clinique</span></div>
+  <h2>Ajouter un patient</h2>
+  <div class="card">
+    <div class="form-group"><label class="control-label">Nom</label><div class="controls"><input type="text" id="lastname" value="EXEMPLE"></div></div>
+    <div class="form-group"><label class="control-label">Prénom</label><div class="controls"><input type="text" id="firstname" value="Jean"></div></div>
+    <div class="form-group"><label class="control-label">Date de naissance</label><div class="controls"><input type="text" id="birth" value="09/01/2015"></div></div>
+    <div class="form-group"><label class="control-label"> Portable </label><div class="controls"><agitools-widget-phone><div class="input-group"><select><option value="BE" selected>BE</option><option value="FR">FR</option></select><input type="text" id="portable" value="0470123456"></div></agitools-widget-phone></div></div>
+    <div class="form-group"><label class="control-label">Email</label><div class="controls"><input type="email" id="email" ng-model="$ctrl.user.email"></div></div>
+    <div class="form-group"><label class="control-label">Ville</label><div class="controls"><input type="text" id="town" value="Exempleville"></div></div>
+    <div class="actions"><button class="btn">Annuler</button><button class="btn btn-primary">Enregistrer</button></div>
+  </div>
+</body></html>

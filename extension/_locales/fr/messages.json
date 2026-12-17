@@ -1,0 +1,1460 @@
+{
+  "about_by": {
+    "message": "Conçu et développé par $1"
+  },
+  "about_contact": {
+    "message": "Contact"
+  },
+  "about_country": {
+    "message": "Belgique"
+  },
+  "about_independent": {
+    "message": "Lumod est une extension indépendante, compatible avec OrthoADVANCE : elle n'est ni éditée, ni approuvée par l'éditeur d'OrthoADVANCE. Les marques citées appartiennent à leurs titulaires."
+  },
+  "about_license": {
+    "message": "Logiciel libre, licence $1"
+  },
+  "about_site": {
+    "message": "Site de Lumod"
+  },
+  "about_source": {
+    "message": "Code source (GitHub)"
+  },
+  "about_sync": {
+    "message": "Réglages et adresses du cabinet : synchronisés par Chrome entre les postes du même compte Google. Numéro de poste, mode débogage et historique restent sur chaque poste."
+  },
+  "about_tagline": {
+    "message": "Boîte à outils modulaire pour les secrétariats qui utilisent OrthoADVANCE."
+  },
+  "about_thirdParty": {
+    "message": "Glyphe d'appel : Material Symbols (Apache 2.0). Numéros de tous les pays : libphonenumber-js (MIT), incluse dans Lumod. Voir THIRD_PARTY_NOTICES."
+  },
+  "action_title_notice": {
+    "message": "Lumod : configuration à compléter"
+  },
+  "action_title_off": {
+    "message": "Lumod est désactivé"
+  },
+  "cfg_bannerInvalid": {
+    "message": "Configuration invalide : corrigez l'adresse signalée."
+  },
+  "cfg_bannerMissing": {
+    "message": "Configuration manquante : indiquez les adresses OrthoADVANCE du cabinet."
+  },
+  "cfg_colKey": {
+    "message": "Réglage"
+  },
+  "cfg_colUse": {
+    "message": "Sert à"
+  },
+  "cfg_colValue": {
+    "message": "Valeur"
+  },
+  "cfg_derived": {
+    "message": "devinée"
+  },
+  "cfg_ed_add": {
+    "message": "+ Ajouter une adresse"
+  },
+  "cfg_ed_advanced": {
+    "message": "Réglages avancés (facultatifs)"
+  },
+  "cfg_ed_applied": {
+    "message": "Enregistré et appliqué"
+  },
+  "cfg_ed_appliedText": {
+    "message": "Les nouvelles adresses sont actives, y compris dans les onglets OrthoADVANCE déjà ouverts. Chrome les recopie sur les autres postes du même compte Google en quelques instants (au prochain démarrage pour un poste éteint)."
+  },
+  "cfg_ed_chooseOther": {
+    "message": "Choisir le fichier…"
+  },
+  "cfg_ed_clear": {
+    "message": "Effacer les adresses enregistrées dans Chrome"
+  },
+  "cfg_ed_cleared": {
+    "message": "Adresses effacées"
+  },
+  "cfg_ed_copied": {
+    "message": "Texte de config.txt copié"
+  },
+  "cfg_ed_copyFailed": {
+    "message": "Copie impossible"
+  },
+  "cfg_ed_copyText": {
+    "message": "Copier le texte"
+  },
+  "cfg_ed_detect": {
+    "message": "Détecter automatiquement"
+  },
+  "cfg_ed_detectNone": {
+    "message": "Aucun onglet OrthoADVANCE ouvert"
+  },
+  "cfg_ed_detectNoneText": {
+    "message": "Ouvrez OrthoADVANCE dans un autre onglet (connectez-vous), puis cliquez à nouveau sur « Détecter automatiquement »."
+  },
+  "cfg_ed_detected": {
+    "message": "Adresses détectées : cabinet « $1 »"
+  },
+  "cfg_ed_detectedText": {
+    "message": "Lumod les a trouvées dans vos onglets OrthoADVANCE ouverts. Vérifiez-les, puis cliquez sur Enregistrer."
+  },
+  "cfg_ed_download": {
+    "message": "Télécharger config.txt"
+  },
+  "cfg_ed_downloaded": {
+    "message": "config.txt téléchargé"
+  },
+  "cfg_ed_downloadedText": {
+    "message": "Copie de sauvegarde au format config.txt. Vous pouvez la réimporter ici à tout moment, ou la placer dans le dossier de Lumod pour une installation depuis un dossier."
+  },
+  "cfg_ed_failed": {
+    "message": "Enregistrement impossible"
+  },
+  "cfg_ed_failedText": {
+    "message": "Chrome n'a pas pu enregistrer les adresses. Rien n'a été modifié. Réessayez dans un instant, ou téléchargez le fichier pour en garder une copie."
+  },
+  "cfg_ed_fromFile": {
+    "message": "Adresses lues dans config.txt"
+  },
+  "cfg_ed_fromFileText": {
+    "message": "Ces adresses viennent du fichier config.txt du dossier de Lumod. En cliquant sur « Enregistrer », elles seront enregistrées dans Chrome et recopiées sur les autres postes ; config.txt ne servira plus que de secours."
+  },
+  "cfg_ed_howTo": {
+    "message": "Une seule fois suffit : avec le même compte Google connecté dans Chrome (synchronisation activée, « Extensions » et « Paramètres » cochés), les autres postes reçoivent les adresses automatiquement."
+  },
+  "cfg_ed_howToNoPicker": {
+    "message": "Ce navigateur ne permet pas d'enregistrer directement : téléchargez le fichier, puis placez-le dans le dossier de Lumod (celui qui contient manifest.json) sous le nom config.txt."
+  },
+  "cfg_ed_ifEmpty": {
+    "message": "Si vide : $1"
+  },
+  "cfg_ed_import": {
+    "message": "Importer config.txt…"
+  },
+  "cfg_ed_importFailed": {
+    "message": "Fichier non reconnu"
+  },
+  "cfg_ed_importFailedText": {
+    "message": "Ce fichier ne contient aucune adresse Lumod (format attendu : celui de config.txt, par exemple « oa_url = https://….orthoadvance.com »). Rien n'a été modifié."
+  },
+  "cfg_ed_imported": {
+    "message": "Fichier importé"
+  },
+  "cfg_ed_importedText": {
+    "message": "Les adresses de « $1 » ont été reprises ci-dessus. Vérifiez-les puis cliquez sur « Enregistrer »."
+  },
+  "cfg_ed_intro": {
+    "message": "Modifiez ici les adresses du cabinet. Chaque adresse est vérifiée pendant la frappe."
+  },
+  "cfg_ed_lbl_oa_callback_url": {
+    "message": "Rappel VoIP"
+  },
+  "cfg_ed_lbl_oa_front2_url": {
+    "message": "Interface web bêta"
+  },
+  "cfg_ed_lbl_oa_front_url": {
+    "message": "Interface web (classique)"
+  },
+  "cfg_ed_lbl_oa_url": {
+    "message": "Serveur de l'application"
+  },
+  "cfg_ed_lbl_softphone_variable": {
+    "message": "Variable du softphone"
+  },
+  "cfg_ed_newFile": {
+    "message": "Aucune adresse enregistrée"
+  },
+  "cfg_ed_newFileText": {
+    "message": "Remplissez les adresses (ou importez un fichier config.txt) puis enregistrez."
+  },
+  "cfg_ed_notLumod": {
+    "message": "Ce n'est pas le config.txt de Lumod"
+  },
+  "cfg_ed_notLumodText": {
+    "message": "Le fichier « $1 » ne correspond pas à la configuration que Lumod utilise : rien n'a été écrit. Cliquez sur « Choisir le fichier… » et sélectionnez config.txt dans le dossier de Lumod (celui qui contient manifest.json)."
+  },
+  "cfg_ed_otherFile": {
+    "message": "Enregistré, mais pas dans le fichier que Lumod lit"
+  },
+  "cfg_ed_otherFileText": {
+    "message": "Le fichier « $1 » a bien été écrit, mais Lumod lit toujours l'ancien config.txt. Cliquez sur « Choisir le fichier… » et sélectionnez config.txt dans le dossier de Lumod (celui qui contient manifest.json)."
+  },
+  "cfg_ed_preview": {
+    "message": "Voir le texte enregistré"
+  },
+  "cfg_ed_remove": {
+    "message": "Retirer cette adresse"
+  },
+  "cfg_ed_required": {
+    "message": "obligatoire"
+  },
+  "cfg_ed_save": {
+    "message": "Enregistrer"
+  },
+  "cfg_ed_simpleBad": {
+    "message": "Adresse non reconnue : collez l'adresse d'une page OrthoADVANCE du cabinet, par exemple https://exemple-front1.orthoadvance.com/…"
+  },
+  "cfg_ed_simpleHelp": {
+    "message": "Une seule adresse suffit : collez celle de n'importe quelle page OrthoADVANCE du cabinet (ancienne ou nouvelle version), ou cliquez sur « Détecter automatiquement » avec OrthoADVANCE ouvert dans un autre onglet. Lumod trouve seul le reste."
+  },
+  "cfg_ed_simpleLabel": {
+    "message": "Adresse OrthoADVANCE du cabinet"
+  },
+  "cfg_ed_simpleOk": {
+    "message": "Reconnu : serveur $1 · interface $2 · nouvelle version $3"
+  },
+  "cfg_ed_title": {
+    "message": "Modifier les adresses"
+  },
+  "cfg_ed_tooLong": {
+    "message": "Le texte est trop long pour être enregistré dans Chrome (7 000 caractères au plus). Retirez des commentaires ou des adresses inutiles."
+  },
+  "cfg_err_badDomain": {
+    "message": "l'adresse doit se terminer par .orthoadvance.com"
+  },
+  "cfg_err_badUrl": {
+    "message": "adresse non valide"
+  },
+  "cfg_err_badVariable": {
+    "message": "variable non valide (sans espace ni & # ? =)"
+  },
+  "cfg_err_credentials": {
+    "message": "l'adresse ne doit pas contenir d'identifiant ni de mot de passe"
+  },
+  "cfg_err_duplicate": {
+    "message": "indiqué deux fois : la dernière valeur est utilisée"
+  },
+  "cfg_err_empty": {
+    "message": "valeur vide"
+  },
+  "cfg_err_notHttps": {
+    "message": "l'adresse doit commencer par https://"
+  },
+  "cfg_err_path": {
+    "message": "seulement le domaine : rien après .orthoadvance.com"
+  },
+  "cfg_err_placeholders": {
+    "message": "l'adresse doit contenir {numero} et {poste}"
+  },
+  "cfg_err_port": {
+    "message": "l'adresse ne doit pas indiquer de port"
+  },
+  "cfg_err_query": {
+    "message": "pas de paramètres (?…) ni de # dans l'adresse"
+  },
+  "cfg_err_syntax": {
+    "message": "ligne incomprise (forme attendue : nom = valeur)"
+  },
+  "cfg_err_unknownKey": {
+    "message": "réglage inconnu, ignoré"
+  },
+  "cfg_host_absent": {
+    "message": "Absent"
+  },
+  "cfg_host_derived": {
+    "message": "Devinée"
+  },
+  "cfg_host_ignored": {
+    "message": "Ignoré"
+  },
+  "cfg_host_ignored_help": {
+    "message": "déjà indiqué plus haut"
+  },
+  "cfg_host_invalid": {
+    "message": "Invalide"
+  },
+  "cfg_host_valid": {
+    "message": "Valide"
+  },
+  "cfg_hosts_count": {
+    "message": "$1 utilisé(s)"
+  },
+  "cfg_hosts_title": {
+    "message": "Hôtes OrthoADVANCE"
+  },
+  "cfg_intro": {
+    "message": "Les adresses OrthoADVANCE du cabinet sont enregistrées dans Chrome et recopiées automatiquement sur les postes connectés au même compte Google (synchronisation Chrome). Elles ne contiennent aucune donnée de patient."
+  },
+  "cfg_keyMissing": {
+    "message": "manquante (nécessaire pour : $1)"
+  },
+  "cfg_legacyHint": {
+    "message": "Valeur reprise de l'ancienne version, à recopier :"
+  },
+  "cfg_legacyTitle": {
+    "message": "Adresses enregistrées par l'ancienne extension Fiche appelant (pour information)"
+  },
+  "cfg_oa_callback_url": {
+    "message": "Adresse de la requête de rappel VoIP envoyée à OrthoADVANCE, avec {numero} et {poste}."
+  },
+  "cfg_oa_front2_url": {
+    "message": "Nouvelle interface web OrthoADVANCE (bêta, « front2 ») ; facultative, plusieurs adresses possibles."
+  },
+  "cfg_oa_front_url": {
+    "message": "Interface web classique OrthoADVANCE (« front1 », « Créer un dossier ») ; plusieurs adresses possibles."
+  },
+  "cfg_oa_url": {
+    "message": "Application OrthoADVANCE du cabinet (recherche des patients, rappel VoIP) ; plusieurs adresses possibles, la première sert à la recherche."
+  },
+  "cfg_problemLine": {
+    "message": "Ligne $1 — $2"
+  },
+  "cfg_readAt": {
+    "message": "Lue le $1"
+  },
+  "cfg_reload": {
+    "message": "Recharger la configuration"
+  },
+  "cfg_reloaded": {
+    "message": "Configuration relue"
+  },
+  "cfg_setup_btn": {
+    "message": "Configurer"
+  },
+  "cfg_setup_done": {
+    "message": "C'est fait : Lumod est configuré. Ces adresses restent modifiables dans Options › Technique."
+  },
+  "cfg_setup_intro": {
+    "message": "Lumod n'a pas encore les adresses OrthoADVANCE du cabinet. Renseignez-les ci-dessous (ou importez un fichier config.txt) puis enregistrez : elles seront recopiées sur les autres postes du même compte Google, et plus rien ne vous sera demandé."
+  },
+  "cfg_setup_invalid": {
+    "message": "La configuration contient une erreur : corrigez l'adresse signalée en rouge ci-dessous puis enregistrez."
+  },
+  "cfg_setup_title": {
+    "message": "Configurer Lumod"
+  },
+  "cfg_softphone_variable": {
+    "message": "Variable que le softphone remplace par le numéro de l'appelant dans le lien."
+  },
+  "cfg_source_chrome": {
+    "message": "Source : adresses enregistrées dans Chrome (synchronisées entre les postes)."
+  },
+  "cfg_source_file": {
+    "message": "Source : fichier config.txt du dossier de Lumod (aucune adresse enregistrée dans Chrome)."
+  },
+  "cfg_state_empty": {
+    "message": "Vide"
+  },
+  "cfg_state_invalid": {
+    "message": "Invalide"
+  },
+  "cfg_state_missing": {
+    "message": "Absente"
+  },
+  "cfg_state_ok": {
+    "message": "Lue"
+  },
+  "cfg_title": {
+    "message": "Configuration du cabinet"
+  },
+  "cfg_valueMissingOptional": {
+    "message": "absente (facultative)"
+  },
+  "cfg_valueMissingRequired": {
+    "message": "absente (obligatoire)"
+  },
+  "common_cancel": {
+    "message": "Annuler"
+  },
+  "common_confirm": {
+    "message": "Confirmer"
+  },
+  "common_copyFailed": {
+    "message": "Copie impossible"
+  },
+  "common_invalidValue": {
+    "message": "Valeur non valide : elle n'est pas enregistrée."
+  },
+  "common_off": {
+    "message": "Désactivé"
+  },
+  "common_ok": {
+    "message": "OK"
+  },
+  "common_on": {
+    "message": "Activé"
+  },
+  "common_problem": {
+    "message": "À vérifier"
+  },
+  "common_saved": {
+    "message": "Enregistré"
+  },
+  "common_version": {
+    "message": "Version $1"
+  },
+  "copy_action_both": {
+    "message": "nom + date"
+  },
+  "copy_action_date": {
+    "message": "date"
+  },
+  "copy_action_name": {
+    "message": "nom"
+  },
+  "copy_combo_click": {
+    "message": "Clic"
+  },
+  "copy_combo_cmdShift": {
+    "message": "⌘ Cmd + Maj + clic"
+  },
+  "copy_combo_ctrlShift": {
+    "message": "Ctrl + Maj + clic"
+  },
+  "copy_combo_shift": {
+    "message": "Maj + clic"
+  },
+  "copy_done_both": {
+    "message": "Nom + date copiés"
+  },
+  "copy_done_date": {
+    "message": "Date copiée"
+  },
+  "copy_done_name": {
+    "message": "Nom copié"
+  },
+  "copy_failed": {
+    "message": "Copie impossible"
+  },
+  "copy_title": {
+    "message": "Copier"
+  },
+  "copy_unavailable": {
+    "message": "Information illisible : rien n'a été copié"
+  },
+  "core_copyNational": {
+    "message": "Numéros copiés sans indicatif"
+  },
+  "core_copyNational_frequent": {
+    "message": "Pays voisins"
+  },
+  "core_copyNational_help": {
+    "message": "Les numéros de ce pays sont copiés sans indicatif (0470 12 34 56). Pour copier avec l'indicatif : Maj + clic sur « Copier le numéro », Ctrl + Maj + clic sur un bouton d'appel. Les numéros étrangers gardent toujours leur indicatif."
+  },
+  "core_copyNational_none": {
+    "message": "Aucun (toujours l'indicatif)"
+  },
+  "core_copyNational_others": {
+    "message": "Tous les pays"
+  },
+  "core_debug": {
+    "message": "Mode débogage"
+  },
+  "core_debug_help": {
+    "message": "Écrit des informations de diagnostic dans la console du navigateur (F12). À laisser éteint en temps normal."
+  },
+  "core_enabled": {
+    "message": "Activer Lumod"
+  },
+  "core_enabled_help": {
+    "message": "Éteint, Lumod n'a plus aucun effet : aucun bouton, aucune recherche."
+  },
+  "core_theme": {
+    "message": "Thème"
+  },
+  "core_theme_auto": {
+    "message": "Automatique"
+  },
+  "core_theme_dark": {
+    "message": "Foncé"
+  },
+  "core_theme_help": {
+    "message": "Apparence des pages de Lumod. « Automatique » suit le réglage de votre ordinateur."
+  },
+  "core_theme_light": {
+    "message": "Clair"
+  },
+  "diag_button": {
+    "message": "Copier un diagnostic de la page (presse-papiers uniquement)"
+  },
+  "diag_copied": {
+    "message": "Diagnostic copié dans le presse-papiers"
+  },
+  "diag_error": {
+    "message": "Diagnostic impossible sur cette page."
+  },
+  "diag_help": {
+    "message": "Si un bouton de Lumod n'apparaît pas dans OrthoADVANCE, copie un mauvais texte ou si le bandeau de vigilance ne s'affiche pas : ouvrez la fiche concernée, revenez ici et cliquez sur le bouton, puis collez le résultat à l'auteur."
+  },
+  "diag_noTab": {
+    "message": "Ouvrez d'abord une fiche OrthoADVANCE (sur une adresse configurée)."
+  },
+  "diag_point1": {
+    "message": "Seule la structure de la page est copiée (balises, classes) : chaque lettre devient A ou a, chaque chiffre 9. Aucun nom, aucune date, aucune alerte lisible."
+  },
+  "diag_point2": {
+    "message": "L'adresse est réduite au type de serveur (application, front1, front2), sans nom de domaine ni numéro de dossier."
+  },
+  "diag_point3": {
+    "message": "Rien n'est envoyé : le texte va seulement dans le presse-papiers, et seulement quand vous cliquez."
+  },
+  "diag_title": {
+    "message": "Dépannage"
+  },
+  "extDescription": {
+    "message": "Fiche de l'appelant, appel en un clic, copie du patient et vigilance clinique pour OrthoADVANCE. Tout reste dans Chrome."
+  },
+  "extName": {
+    "message": "Lumod"
+  },
+  "kind_fixed": {
+    "message": "Fixe"
+  },
+  "kind_mobile": {
+    "message": "Mobile"
+  },
+  "legal_diag_text": {
+    "message": "Créé uniquement par un clic sur « Copier un diagnostic de la page ». Il décrit la structure de la page (balises, classes), chaque lettre étant remplacée par A ou a et chaque chiffre par 9 ; l'adresse est réduite au type d'hôte. Le texte va uniquement dans le presse-papiers : c'est vous qui décidez de le transmettre."
+  },
+  "legal_diag_title": {
+    "message": "Diagnostic de dépannage"
+  },
+  "legal_export_text": {
+    "message": "« Exporter mes réglages » crée un fichier avec les réglages communs et les adresses du cabinet, sans historique, sans numéro de poste interne et sans aucune donnée de patient."
+  },
+  "legal_export_title": {
+    "message": "Fichier exporté"
+  },
+  "legal_intro": {
+    "message": "Lumod fonctionne uniquement dans le navigateur Chrome. Elle n'a ni serveur, ni compte propre, ni télémétrie, ni publicité. Cette page décrit précisément ce que Lumod lit, conserve et transmet."
+  },
+  "legal_pageTitle": {
+    "message": "Confidentialité et mentions légales"
+  },
+  "legal_perm_dnr": {
+    "message": "Redirection de liens : afficher la page de recherche de Lumod quand le logiciel de téléphonie ouvre le lien appelant.lumod, sans aucune requête réseau vers ce lien."
+  },
+  "legal_perm_hosts": {
+    "message": "Accès aux sites *.orthoadvance.com (limité en pratique aux adresses configurées) et aux liens appelant.lumod et fiche-appelant.test du logiciel de téléphonie. Aucun accès aux autres sites, ni à l'historique, ni aux cookies."
+  },
+  "legal_perm_scripting": {
+    "message": "Scripts : ajouter les boutons et le bandeau dans les pages OrthoADVANCE des adresses configurées, et seulement celles-là."
+  },
+  "legal_perm_storage": {
+    "message": "Stockage : réglages et adresses du cabinet (synchronisés par Chrome), numéro de poste et historique (sur ce poste)."
+  },
+  "legal_perm_title": {
+    "message": "Permissions demandées"
+  },
+  "legal_read_1": {
+    "message": "Les pages OrthoADVANCE des adresses configurées par le cabinet, et seulement celles-là : numéros de téléphone affichés (bouton d'appel), nom et date de naissance du patient dans le bandeau au moment d'un clic sur Copier, alertes cliniques déjà affichées par OrthoADVANCE (bandeau Vigilance clinique). Aucun texte libre n'est analysé."
+  },
+  "legal_read_2": {
+    "message": "Les résultats de recherche OrthoADVANCE, quand un appel arrive par le lien du logiciel de téléphonie ou lors d'une recherche manuelle, et la liste des patients du jour (nom, âge, heure du rendez-vous) à l'ouverture de la fenêtre de Lumod, si ce réglage est activé. Rien de cela n'est conservé."
+  },
+  "legal_read_3": {
+    "message": "Les adresses du cabinet : enregistrées dans Chrome, ou à défaut le fichier config.txt du dossier de l'extension (installation depuis un dossier)."
+  },
+  "legal_read_4": {
+    "message": "Seulement si vous les activez (désactivées par défaut) : le numéro collé dans un champ téléphone d'OrthoADVANCE (« Coller proprement les numéros »), et l'adresse e-mail en cours de saisie dans une fiche (« Repérer les fautes de frappe dans les e-mails », réglage propre à chaque poste), pour les remettre en forme dans le champ. Rien n'est conservé ni envoyé."
+  },
+  "legal_read_title": {
+    "message": "Ce que Lumod lit"
+  },
+  "legal_send_1": {
+    "message": "Uniquement des requêtes vers OrthoADVANCE, avec la session déjà ouverte de l'utilisateur : recherche du numéro de l'appelant (ou du nom ou de la date de naissance que vous tapez dans Lumod : page de l'appelant ou pop-up) et, si vous l'activez, rappel VoIP (numéro de l'appelant et numéro de poste)."
+  },
+  "legal_send_2": {
+    "message": "Rien à l'auteur, rien à un tiers. Aucune donnée n'est vendue ni utilisée à d'autres fins. La synchronisation des réglages est assurée par Chrome lui-même, avec votre compte Google."
+  },
+  "legal_send_title": {
+    "message": "Ce que Lumod transmet"
+  },
+  "legal_store_1": {
+    "message": "Réglages de Lumod et adresses OrthoADVANCE du cabinet, dans le stockage de Chrome. Si la synchronisation Chrome est activée, Chrome les recopie sur les postes connectés au même compte Google. Ils ne contiennent aucune donnée de patient."
+  },
+  "legal_store_2": {
+    "message": "Sur ce poste uniquement (jamais synchronisés) : numéro de poste interne (rappel VoIP), mode débogage, repérage des fautes dans les e-mails, derniers numéros appelés avec Appel rapide (effaçables à tout moment ; historique désactivable)."
+  },
+  "legal_store_3": {
+    "message": "Pendant la session : identifiant technique de l'onglet « fiche » et liste des hôtes validés (aucun contenu de page)."
+  },
+  "legal_store_4": {
+    "message": "Jamais : le nom, la date de naissance ou les alertes cliniques d'un patient ne sont enregistrés, synchronisés, écrits dans les journaux (même en mode débogage) ni exportés. Le numéro de l'appelant n'apparaît dans la console du navigateur qu'en mode débogage."
+  },
+  "legal_store_title": {
+    "message": "Ce que Lumod conserve"
+  },
+  "legal_summary_title": {
+    "message": "En bref"
+  },
+  "legal_terms_aid": {
+    "message": "Lumod est une aide à l'utilisation d'OrthoADVANCE, fournie telle quelle : elle ne remplace pas l'affichage officiel d'OrthoADVANCE, qui fait toujours foi (en particulier pour les alertes cliniques)."
+  },
+  "legal_terms_author": {
+    "message": "Auteur : Renaud Godefroid (Belgique), © 2026. Lumod est un logiciel libre : son code est publié sous la licence GNU Affero General Public License, version 3 ou ultérieure (AGPL-3.0-or-later). Chacun peut l'utiliser, l'étudier, le modifier et le redistribuer, à condition de publier sous la même licence le code de toute version modifiée, y compris lorsqu'elle est utilisée à travers un réseau, et de conserver le nom de l'auteur. Le nom « Lumod » et les logos ne sont pas couverts par cette licence et restent réservés à l'auteur."
+  },
+  "legal_terms_brands": {
+    "message": "OrthoADVANCE est une marque de son titulaire. Lumod est une extension indépendante, ni éditée ni approuvée par l'éditeur d'OrthoADVANCE."
+  },
+  "legal_terms_third": {
+    "message": "Composants tiers : glyphe du combiné téléphonique issu de Material Symbols (Google, licence Apache 2.0) ; numéros de tous les pays : libphonenumber-js (licence MIT), incluse dans Lumod ; fautes de frappe dans les e-mails : Mailcheck (licence MIT), inclus dans Lumod."
+  },
+  "legal_terms_title": {
+    "message": "Mentions légales"
+  },
+  "legal_updated": {
+    "message": "mise à jour le 17 décembre 2026"
+  },
+  "mod_callerFile_absentText": {
+    "message": "Aucun numéro n'a été reçu dans l'adresse. Vérifiez le lien configuré dans le softphone (voir les options) ou lancez la recherche à la main."
+  },
+  "mod_callerFile_absentTitle": {
+    "message": "Numéro absent ou illisible"
+  },
+  "mod_callerFile_appts": {
+    "message": "$1 rendez-vous à venir"
+  },
+  "mod_callerFile_birthAge": {
+    "message": "$1 · $2 ans"
+  },
+  "mod_callerFile_bringToFront": {
+    "message": "Mettre l'onglet au premier plan à chaque appel"
+  },
+  "mod_callerFile_bringToFront_help": {
+    "message": "La fiche de l'appelant s'affiche devant vous dès que le softphone envoie l'appel. Si le système empêche Chrome de passer devant, l'onglet est sélectionné et Chrome clignote dans la barre des tâches (Windows) ou rebondit dans le Dock (Mac)."
+  },
+  "mod_callerFile_cbFailedCode": {
+    "message": "Échec (code $1)."
+  },
+  "mod_callerFile_cbReasonConfig": {
+    "message": "Adresse du rappel absente de la configuration."
+  },
+  "mod_callerFile_cbReasonError": {
+    "message": "Erreur inattendue."
+  },
+  "mod_callerFile_cbReasonInactive": {
+    "message": "Le module est désactivé ou en pause."
+  },
+  "mod_callerFile_cbReasonNumber": {
+    "message": "Numéro de test illisible."
+  },
+  "mod_callerFile_cbReasonPoste": {
+    "message": "Renseignez d'abord le numéro de poste."
+  },
+  "mod_callerFile_cbSent": {
+    "message": "Envoyé (code $1)."
+  },
+  "mod_callerFile_cbTimeout": {
+    "message": "Échec : délai dépassé."
+  },
+  "mod_callerFile_cbUnreachable": {
+    "message": "Échec : OrthoADVANCE injoignable."
+  },
+  "mod_callerFile_configTitle": {
+    "message": "Configuration à compléter"
+  },
+  "mod_callerFile_copied": {
+    "message": "Copié : $1"
+  },
+  "mod_callerFile_copyLink": {
+    "message": "Copier le lien"
+  },
+  "mod_callerFile_copyNumber": {
+    "message": "Copier le numéro"
+  },
+  "mod_callerFile_copyNumberHint": {
+    "message": "Maj + clic : avec l'indicatif"
+  },
+  "mod_callerFile_createContact": {
+    "message": "Créer un contact"
+  },
+  "mod_callerFile_createCorrespondant": {
+    "message": "Créer un correspondant"
+  },
+  "mod_callerFile_createFile": {
+    "message": "Créer un dossier"
+  },
+  "mod_callerFile_createHint": {
+    "message": "Le numéro sera inscrit dans « Portable » (dossier, correspondant) ou « Tél. travail » (contact)."
+  },
+  "mod_callerFile_createHintFixed": {
+    "message": "Numéro fixe : il sera inscrit dans « Tél. Domicile » (dossier) ou « Tél. Travail » (correspondant, contact)."
+  },
+  "mod_callerFile_desc": {
+    "message": "Ouvre la fiche du patient qui appelle, directement depuis le softphone."
+  },
+  "mod_callerFile_diag": {
+    "message": "Diagnostic"
+  },
+  "mod_callerFile_diagBtn": {
+    "message": "Lancer le diagnostic"
+  },
+  "mod_callerFile_diagOa_config": {
+    "message": "Adresse OrthoADVANCE absente de la configuration."
+  },
+  "mod_callerFile_diagOa_format": {
+    "message": "Réponse inattendue : OrthoADVANCE a peut-être changé."
+  },
+  "mod_callerFile_diagOa_http": {
+    "message": "OrthoADVANCE a répondu par une erreur."
+  },
+  "mod_callerFile_diagOa_login": {
+    "message": "Non connecté à OrthoADVANCE : ouvrez OrthoADVANCE et connectez-vous."
+  },
+  "mod_callerFile_diagOa_network": {
+    "message": "OrthoADVANCE est injoignable (connexion ou adresse)."
+  },
+  "mod_callerFile_diagOa_ok": {
+    "message": "Session OrthoADVANCE valide, recherche accessible."
+  },
+  "mod_callerFile_diagOa_timeout": {
+    "message": "OrthoADVANCE ne répond pas (délai dépassé)."
+  },
+  "mod_callerFile_diagRuleKo": {
+    "message": "Le lien du softphone n'est pas pris en charge : rechargez l'extension (⟳)."
+  },
+  "mod_callerFile_diagRuleOk": {
+    "message": "Le lien du softphone est bien pris en charge par Lumod."
+  },
+  "mod_callerFile_diagRunning": {
+    "message": "Vérification en cours…"
+  },
+  "mod_callerFile_diagVersion": {
+    "message": "Lumod version $1."
+  },
+  "mod_callerFile_diag_help": {
+    "message": "Vérifie que tout est en place (utile en cas de problème)."
+  },
+  "mod_callerFile_due": {
+    "message": "À régler : $1"
+  },
+  "mod_callerFile_errCode": {
+    "message": "Code de réponse : $1"
+  },
+  "mod_callerFile_err_format_text": {
+    "message": "La page reçue n'a pas la forme attendue (OrthoADVANCE a peut-être changé). Lancez la recherche directement dans OrthoADVANCE et vérifiez l'identité du patient."
+  },
+  "mod_callerFile_err_format_title": {
+    "message": "Réponse inattendue"
+  },
+  "mod_callerFile_err_http_text": {
+    "message": "Le serveur a répondu par une erreur. Réessayez dans un instant, ou lancez la recherche directement dans OrthoADVANCE."
+  },
+  "mod_callerFile_err_http_title": {
+    "message": "OrthoADVANCE a renvoyé une erreur"
+  },
+  "mod_callerFile_err_login_hint": {
+    "message": "Raccourci : C copie le numéro (Maj + C : avec l'indicatif)."
+  },
+  "mod_callerFile_err_login_text": {
+    "message": "Lumod ne peut pas chercher le dossier sans votre session OrthoADVANCE. Vous pouvez déjà copier le numéro ; connectez-vous, puis revenez ici : la recherche reprendra d'elle-même."
+  },
+  "mod_callerFile_err_login_title": {
+    "message": "Vous n'êtes pas connecté à OrthoADVANCE"
+  },
+  "mod_callerFile_err_network_text": {
+    "message": "Impossible de contacter OrthoADVANCE. Vérifiez la connexion internet, puis réessayez."
+  },
+  "mod_callerFile_err_network_title": {
+    "message": "OrthoADVANCE est injoignable"
+  },
+  "mod_callerFile_err_timeout_text": {
+    "message": "La recherche a pris plus de 8 secondes. Réessayez, ou lancez la recherche directement dans OrthoADVANCE."
+  },
+  "mod_callerFile_err_timeout_title": {
+    "message": "OrthoADVANCE ne répond pas"
+  },
+  "mod_callerFile_foundMany": {
+    "message": "$1 dossiers trouvés"
+  },
+  "mod_callerFile_foundOne": {
+    "message": "1 dossier trouvé"
+  },
+  "mod_callerFile_internalNumber": {
+    "message": "Numéro de poste à notifier"
+  },
+  "mod_callerFile_internalNumber_help": {
+    "message": "Indispensable pour le rappel VoIP : sans poste, rien n'est envoyé (sinon OrthoADVANCE pourrait notifier tout le cabinet). Chiffres et + * # uniquement."
+  },
+  "mod_callerFile_internalNumber_ph": {
+    "message": "Ex. 101"
+  },
+  "mod_callerFile_likely": {
+    "message": "Probable"
+  },
+  "mod_callerFile_linkCopied": {
+    "message": "Lien copié"
+  },
+  "mod_callerFile_linkStep1": {
+    "message": "Cliquez sur « Copier le lien »."
+  },
+  "mod_callerFile_linkStep2": {
+    "message": "Dans les réglages du softphone, collez-le à l'endroit prévu pour le lien à ouvrir lors d'un appel entrant."
+  },
+  "mod_callerFile_linkStep3": {
+    "message": "Vérifiez que Chrome est le navigateur par défaut du poste, puis passez un appel test."
+  },
+  "mod_callerFile_linkTitle": {
+    "message": "Lien à renseigner dans le softphone"
+  },
+  "mod_callerFile_linkVariableHint": {
+    "message": "Remplacez XXXXXX par la variable du numéro appelant de votre softphone, ou indiquez-la une fois pour toutes dans Technique › « Modifier les adresses » (softphone_variable)."
+  },
+  "mod_callerFile_listHint": {
+    "message": "↑ ↓ choisir · Entrée ouvrir · 1 à 9 accès direct · C copier le numéro · Ctrl/Cmd + clic nouvel onglet"
+  },
+  "mod_callerFile_loading": {
+    "message": "Recherche du dossier…"
+  },
+  "mod_callerFile_lumodOffTitle": {
+    "message": "Lumod est désactivé"
+  },
+  "mod_callerFile_manualSubmit": {
+    "message": "Chercher"
+  },
+  "mod_callerFile_manualTitle": {
+    "message": "Chercher un dossier"
+  },
+  "mod_callerFile_maskedText": {
+    "message": "L'appelant a masqué son numéro, ou le numéro reçu n'a pas pu être interprété. Aucune recherche n'a été lancée."
+  },
+  "mod_callerFile_maskedTitle": {
+    "message": "Numéro masqué ou illisible"
+  },
+  "mod_callerFile_moduleOffTitle": {
+    "message": "Fiche appelant est désactivé"
+  },
+  "mod_callerFile_name": {
+    "message": "Fiche appelant"
+  },
+  "mod_callerFile_nextAppt": {
+    "message": "Prochain rendez-vous"
+  },
+  "mod_callerFile_noAppt": {
+    "message": "Aucun RDV prévu"
+  },
+  "mod_callerFile_noFront": {
+    "message": "« Créer un dossier » n'est pas disponible : ajoutez l'adresse de l'interface web (oa_front_url) dans Technique › « Modifier les adresses »."
+  },
+  "mod_callerFile_noStatusText": {
+    "message": "L'extension est peut-être en train de redémarrer. Réessayez dans un instant."
+  },
+  "mod_callerFile_noStatusTitle": {
+    "message": "Lumod ne répond pas"
+  },
+  "mod_callerFile_noneKeys": {
+    "message": "Clavier : R chercher par nom · N créer un dossier · C copier le numéro (Maj + C : avec l'indicatif)"
+  },
+  "mod_callerFile_noneKeysNoFront": {
+    "message": "Clavier : R chercher par nom · C copier le numéro (Maj + C : avec l'indicatif)"
+  },
+  "mod_callerFile_noneText": {
+    "message": "Aucun patient n'est enregistré avec ce numéro. Le numéro est peut-être absent du dossier : vous pouvez lancer la recherche dans OrthoADVANCE."
+  },
+  "mod_callerFile_noneTitle": {
+    "message": "Aucun dossier pour $1"
+  },
+  "mod_callerFile_notifyNoPoste": {
+    "message": "Le rappel VoIP est activé mais aucun numéro de poste valide n'est renseigné : rien ne sera envoyé."
+  },
+  "mod_callerFile_notifyOa": {
+    "message": "Rappel VoIP vers OrthoADVANCE"
+  },
+  "mod_callerFile_notifyOa_help": {
+    "message": "À chaque appel reçu par le softphone, envoie aussi à OrthoADVANCE, une seule fois et en arrière-plan, la requête de rappel VoIP avec le numéro de l'appelant. Rien ne s'ouvre. Jamais pour une recherche saisie à la main. Nécessite le numéro de poste ci-dessous."
+  },
+  "mod_callerFile_offText": {
+    "message": "Aucune recherche n'a été faite. Réactivez-le pour retrouver la fiche de l'appelant."
+  },
+  "mod_callerFile_open": {
+    "message": "Ouvrir"
+  },
+  "mod_callerFile_openDirect": {
+    "message": "Ouvrir directement la fiche s'il n'y a qu'un seul dossier"
+  },
+  "mod_callerFile_openDirect_help": {
+    "message": "Sinon, la liste des dossiers trouvés s'affiche même pour un seul résultat."
+  },
+  "mod_callerFile_openIn": {
+    "message": "Ouvrir la fiche dans"
+  },
+  "mod_callerFile_openIn_help": {
+    "message": "Où s'ouvre la fiche du patient : à la place de la page de recherche, ou dans un nouvel onglet."
+  },
+  "mod_callerFile_openIn_new": {
+    "message": "Un nouvel onglet"
+  },
+  "mod_callerFile_openIn_same": {
+    "message": "Cet onglet"
+  },
+  "mod_callerFile_openSearch": {
+    "message": "Ouvrir la recherche dans OrthoADVANCE"
+  },
+  "mod_callerFile_phonePlaceholder": {
+    "message": "+32 470 00 00 00"
+  },
+  "mod_callerFile_popupAll": {
+    "message": "Voir les $1 dossiers dans OrthoADVANCE"
+  },
+  "mod_callerFile_popupInvalid": {
+    "message": "Tapez un numéro, au moins deux lettres d'un nom, ou une date de naissance (14/08/2004 ou 14082004)."
+  },
+  "mod_callerFile_popupLabel": {
+    "message": "Numéro de téléphone, nom ou date de naissance"
+  },
+  "mod_callerFile_popupNext": {
+    "message": "· RDV $1"
+  },
+  "mod_callerFile_popupPh": {
+    "message": "Nom, date ou numéro"
+  },
+  "mod_callerFile_popupToday": {
+    "message": "Afficher les patients du jour dans la fenêtre de Lumod"
+  },
+  "mod_callerFile_popupToday_help": {
+    "message": "Sous la recherche, la liste des patients attendus aujourd'hui, avec l'heure du rendez-vous : un clic ouvre le dossier. La liste est lue dans OrthoADVANCE à chaque ouverture de la fenêtre et n'est jamais conservée."
+  },
+  "mod_callerFile_queryBadDate": {
+    "message": "Cette date de naissance n'existe pas : vérifiez-la (14/08/2004 ou 14082004)."
+  },
+  "mod_callerFile_queryError": {
+    "message": "Recherche impossible pour le moment : réessayez."
+  },
+  "mod_callerFile_queryInvalid": {
+    "message": "Tapez au moins deux lettres d'un nom, ou une date de naissance (09/07/2010)."
+  },
+  "mod_callerFile_queryLabel": {
+    "message": "Chercher par nom ou date de naissance"
+  },
+  "mod_callerFile_queryLoading": {
+    "message": "Recherche de « $1 »…"
+  },
+  "mod_callerFile_queryNone": {
+    "message": "Aucun dossier pour « $1 »."
+  },
+  "mod_callerFile_queryPh": {
+    "message": "Ex. Exemple, Chloé Exemple ou 09/07/2010"
+  },
+  "mod_callerFile_querySearch": {
+    "message": "Chercher"
+  },
+  "mod_callerFile_rawPlus": {
+    "message": "Envoyer le « + » sans l'encoder (comme certains softphones)"
+  },
+  "mod_callerFile_reactivate": {
+    "message": "Réactiver"
+  },
+  "mod_callerFile_retry": {
+    "message": "Réessayer"
+  },
+  "mod_callerFile_reuseTab": {
+    "message": "À chaque appel"
+  },
+  "mod_callerFile_reuseTab_help": {
+    "message": "Réutiliser le même onglet évite que les fiches s'accumulent. Dans les deux cas, tout reste dans votre fenêtre Chrome de travail (jamais de nouvelle fenêtre)."
+  },
+  "mod_callerFile_reuseTab_new": {
+    "message": "Ouvrir un nouvel onglet"
+  },
+  "mod_callerFile_reuseTab_reuse": {
+    "message": "Réutiliser le même onglet"
+  },
+  "mod_callerFile_signIn": {
+    "message": "Se connecter à OrthoADVANCE"
+  },
+  "mod_callerFile_stateArchived": {
+    "message": "Archivé"
+  },
+  "mod_callerFile_stateClosed": {
+    "message": "Dossier clos"
+  },
+  "mod_callerFile_stateOpen": {
+    "message": "Dossier ouvert"
+  },
+  "mod_callerFile_stateTutor": {
+    "message": "Parent / tuteur"
+  },
+  "mod_callerFile_testCallback": {
+    "message": "Tester le rappel VoIP"
+  },
+  "mod_callerFile_testCallbackBtn": {
+    "message": "Tester le rappel"
+  },
+  "mod_callerFile_testCallbackLabel": {
+    "message": "Numéro pour le test du rappel"
+  },
+  "mod_callerFile_testCallbackRaw": {
+    "message": "Réponse brute d'OrthoADVANCE"
+  },
+  "mod_callerFile_testCallbackSending": {
+    "message": "Envoi…"
+  },
+  "mod_callerFile_testCallback_help": {
+    "message": "Envoie réellement la requête avec ce numéro : OrthoADVANCE peut afficher une notification pour votre poste."
+  },
+  "mod_callerFile_testSearch": {
+    "message": "Tester comme le softphone"
+  },
+  "mod_callerFile_testSearchBtn": {
+    "message": "Ouvrir la recherche"
+  },
+  "mod_callerFile_testSearchLabel": {
+    "message": "Numéro de test"
+  },
+  "mod_callerFile_testSearch_help": {
+    "message": "Ouvre le lien comme le ferait le softphone (le rappel VoIP part donc aussi s'il est activé)."
+  },
+  "mod_callerFile_today": {
+    "message": "RDV aujourd'hui"
+  },
+  "mod_callerFile_todayAppt": {
+    "message": "Rendez-vous aujourd'hui"
+  },
+  "mod_callerFile_todayAt": {
+    "message": "Rendez-vous aujourd'hui à $1"
+  },
+  "mod_callerFile_todayBanner": {
+    "message": "Signaler un rendez-vous aujourd'hui sur la fiche"
+  },
+  "mod_callerFile_todayBanner_help": {
+    "message": "Quand un dossier est ouvert depuis la fiche appelant et que le patient a rendez-vous aujourd'hui, un petit bandeau le rappelle sur sa fiche (« dans 20 min »). Jamais quand le dossier est ouvert autrement."
+  },
+  "mod_callerFile_todayClose": {
+    "message": "Fermer"
+  },
+  "mod_callerFile_todayError": {
+    "message": "Liste du jour indisponible pour le moment."
+  },
+  "mod_callerFile_todayLoading": {
+    "message": "Chargement des rendez-vous du jour…"
+  },
+  "mod_callerFile_todayNone": {
+    "message": "Aucun patient attendu aujourd'hui."
+  },
+  "mod_callerFile_todayNow": {
+    "message": "Aujourd'hui"
+  },
+  "mod_callerFile_todayTitle": {
+    "message": "Patients du jour"
+  },
+  "mod_copy_action_help": {
+    "message": "Ce que copie cette combinaison. La date est toujours au format JJ/MM/AAAA."
+  },
+  "mod_copy_click": {
+    "message": "Clic"
+  },
+  "mod_copy_ctrlShift": {
+    "message": "Ctrl + Maj + clic"
+  },
+  "mod_copy_desc": {
+    "message": "Petit bouton Copier dans le bandeau du patient d'OrthoADVANCE et sur la page de choix des dossiers : nom, date de naissance, ou les deux."
+  },
+  "mod_copy_name": {
+    "message": "Copie du patient"
+  },
+  "mod_copy_shift": {
+    "message": "Maj + clic"
+  },
+  "mod_quickCall_call": {
+    "message": "Appeler"
+  },
+  "mod_quickCall_callTo": {
+    "message": "Appeler $1"
+  },
+  "mod_quickCall_calling": {
+    "message": "Appel en cours…"
+  },
+  "mod_quickCall_cleanPaste": {
+    "message": "Coller proprement les numéros"
+  },
+  "mod_quickCall_cleanPaste_help": {
+    "message": "Un numéro collé dans un champ téléphone vide d'OrthoADVANCE (Portable, Tél. Domicile, Tél. Travail…) est remis au bon format : « +32 470 12 34 56 » ou « 0470/12.34.56 » deviennent 0470123456. Rien n'est enregistré : c'est vous qui validez le formulaire."
+  },
+  "mod_quickCall_cmd": {
+    "message": "Appeler le numéro sélectionné"
+  },
+  "mod_quickCall_confirm": {
+    "message": "Confirmer avant l'appel"
+  },
+  "mod_quickCall_confirmTitle": {
+    "message": "Appeler $1 ?"
+  },
+  "mod_quickCall_confirm_help": {
+    "message": "Affiche une petite bulle de confirmation près du bouton avant de lancer l'appel."
+  },
+  "mod_quickCall_copied": {
+    "message": "Copié : $1"
+  },
+  "mod_quickCall_copyFailed": {
+    "message": "Copie impossible"
+  },
+  "mod_quickCall_desc": {
+    "message": "Ajoute un bouton téléphone à côté des numéros dans OrthoADVANCE."
+  },
+  "mod_quickCall_emailCheck": {
+    "message": "Repérer les fautes de frappe dans les e-mails (ce poste uniquement)"
+  },
+  "mod_quickCall_emailCheck_help": {
+    "message": "Pendant la saisie d'une adresse dans une fiche d'OrthoADVANCE, dès la première lettre après « @ » (« jean@g »), Lumod propose la suite (« jean@gmail.com ») sous le champ : Tab ou un clic pour l'accepter. Une faute dans le domaine (« gmial.com ») est aussi repérée. Réglage propre à cet ordinateur, jamais recopié sur les autres postes. Rien n'est enregistré ni envoyé."
+  },
+  "mod_quickCall_emailComplete": {
+    "message": "Compléter l'adresse (Tab)"
+  },
+  "mod_quickCall_emailFix": {
+    "message": "Corriger l'adresse"
+  },
+  "mod_quickCall_emailIgnore": {
+    "message": "Garder l'adresse telle quelle"
+  },
+  "mod_quickCall_emailKey": {
+    "message": "Tab"
+  },
+  "mod_quickCall_emailSuggest": {
+    "message": "Vouliez-vous dire $1 ?"
+  },
+  "mod_quickCall_flagIncomplete": {
+    "message": "Signaler les numéros incomplets"
+  },
+  "mod_quickCall_flagIncomplete_help": {
+    "message": "Affiche un point orange à côté des suites de chiffres qui ressemblent presque à un numéro de téléphone."
+  },
+  "mod_quickCall_history": {
+    "message": "Historique des appels"
+  },
+  "mod_quickCall_historyClear": {
+    "message": "Effacer"
+  },
+  "mod_quickCall_historyClearTitle": {
+    "message": "Effacer l'historique"
+  },
+  "mod_quickCall_historyClear_help": {
+    "message": "Supprime la liste des derniers numéros appelés sur ce poste."
+  },
+  "mod_quickCall_historyCleared": {
+    "message": "Historique effacé"
+  },
+  "mod_quickCall_historyEmpty": {
+    "message": "Aucun appel récent."
+  },
+  "mod_quickCall_historyHint": {
+    "message": "Clic : rappeler · Maj + clic : copier"
+  },
+  "mod_quickCall_historyOff": {
+    "message": "Historique désactivé."
+  },
+  "mod_quickCall_historyTitle": {
+    "message": "Derniers appels"
+  },
+  "mod_quickCall_history_help": {
+    "message": "Mémorise les 10 derniers numéros appelés, uniquement sur ce poste. Ils s'affichent dans le menu de Lumod."
+  },
+  "mod_quickCall_incomplete": {
+    "message": "Numéro incomplet ?"
+  },
+  "mod_quickCall_name": {
+    "message": "Appel rapide"
+  },
+  "mod_quickCall_previewHint": {
+    "message": "Clic : appeler · Maj + clic : copier le numéro · Ctrl + Maj + clic : copier avec l'indicatif."
+  },
+  "mod_quickCall_previewText": {
+    "message": "Pour un rendez-vous, appelez le 0470 00 00 00 ou le 02 000 00 00."
+  },
+  "mod_quickCall_previewTitle": {
+    "message": "Aperçu"
+  },
+  "mod_quickCall_protocol": {
+    "message": "Type de lien d'appel"
+  },
+  "mod_quickCall_protocol_callto": {
+    "message": "callto:"
+  },
+  "mod_quickCall_protocol_help": {
+    "message": "Lien utilisé pour lancer l'appel. « tel: » convient à la plupart des applications de téléphonie."
+  },
+  "mod_quickCall_protocol_tel": {
+    "message": "tel:"
+  },
+  "mod_quickCall_selectionInvalid": {
+    "message": "La sélection n'est pas un numéro de téléphone valide."
+  },
+  "mod_quickCall_selectionNone": {
+    "message": "Sélectionnez d'abord un numéro de téléphone."
+  },
+  "mod_quickCall_shortcut": {
+    "message": "Raccourci clavier"
+  },
+  "mod_quickCall_shortcutBtn": {
+    "message": "Modifier le raccourci"
+  },
+  "mod_quickCall_shortcut_help": {
+    "message": "Alt + Maj + P appelle le numéro sélectionné à la souris dans OrthoADVANCE."
+  },
+  "mod_quickCall_size": {
+    "message": "Taille du bouton"
+  },
+  "mod_quickCall_size_help": {
+    "message": "Taille du bouton téléphone affiché à côté des numéros dans OrthoADVANCE."
+  },
+  "mod_quickCall_size_large": {
+    "message": "Grand"
+  },
+  "mod_quickCall_size_normal": {
+    "message": "Normal"
+  },
+  "mod_quickCall_size_small": {
+    "message": "Petit"
+  },
+  "mod_shortcuts_desc": {
+    "message": "Dans un dossier patient, Alt + 1 à 9 ouvre directement Secrétariat, Clinique, Rendez-vous, Règlements… Alt + 0 affiche la liste."
+  },
+  "mod_shortcuts_helpFoot": {
+    "message": "Fonctionne dans tout dossier patient, sauf pendant la saisie dans un champ. Échap ou un clic pour fermer."
+  },
+  "mod_shortcuts_helpTitle": {
+    "message": "Raccourcis du dossier"
+  },
+  "mod_shortcuts_name": {
+    "message": "Raccourcis du dossier"
+  },
+  "mod_shortcuts_s_clinique": {
+    "message": "Clinique"
+  },
+  "mod_shortcuts_s_communications": {
+    "message": "Communications"
+  },
+  "mod_shortcuts_s_infos": {
+    "message": "Informations"
+  },
+  "mod_shortcuts_s_notes": {
+    "message": "Notes"
+  },
+  "mod_shortcuts_s_photos": {
+    "message": "Photos"
+  },
+  "mod_shortcuts_s_profile": {
+    "message": "Secrétariat"
+  },
+  "mod_shortcuts_s_rdv": {
+    "message": "Rendez-vous"
+  },
+  "mod_shortcuts_s_reglements": {
+    "message": "Règlements"
+  },
+  "mod_shortcuts_s_traitements": {
+    "message": "Traitement"
+  },
+  "mod_vigilance_animation": {
+    "message": "Animation du bandeau"
+  },
+  "mod_vigilance_animation_continuous": {
+    "message": "Continue"
+  },
+  "mod_vigilance_animation_help": {
+    "message": "Une lente pulsation attire l'œil. Elle s'arrête quand la souris passe sur le bandeau, et n'est jamais jouée si votre système demande de réduire les animations."
+  },
+  "mod_vigilance_animation_off": {
+    "message": "Aucune"
+  },
+  "mod_vigilance_animation_start": {
+    "message": "10 secondes à l'ouverture"
+  },
+  "mod_vigilance_desc": {
+    "message": "Affiche en rouge, juste sous le bandeau du patient, les alertes cliniques déjà présentes dans OrthoADVANCE. Sans alerte, rien n'est affiché."
+  },
+  "mod_vigilance_more": {
+    "message": "$1 autres alertes : $2"
+  },
+  "mod_vigilance_name": {
+    "message": "Vigilance clinique"
+  },
+  "mod_vigilance_open": {
+    "message": "Ouvrir l'alerte dans OrthoADVANCE"
+  },
+  "mod_vigilance_sticky": {
+    "message": "Garder le bandeau visible en faisant défiler la fiche"
+  },
+  "mod_vigilance_sticky_help": {
+    "message": "Le bandeau reste en haut de l'écran quand vous descendez dans la fiche."
+  },
+  "mod_vigilance_textSize": {
+    "message": "Taille du texte"
+  },
+  "mod_vigilance_textSize_help": {
+    "message": "Taille des alertes dans le bandeau."
+  },
+  "mod_vigilance_textSize_large": {
+    "message": "Grande"
+  },
+  "mod_vigilance_textSize_normal": {
+    "message": "Normale"
+  },
+  "mod_vigilance_title": {
+    "message": "Vigilance clinique"
+  },
+  "mod_vigilance_viewBeta": {
+    "message": "Afficher dans la vue Clinique bêta"
+  },
+  "mod_vigilance_viewClinique": {
+    "message": "Afficher dans la vue Clinique"
+  },
+  "mod_vigilance_viewSecretariat": {
+    "message": "Afficher dans la vue Secrétariat"
+  },
+  "mod_vigilance_views_help": {
+    "message": "Vues d'OrthoADVANCE où le bandeau apparaît. Les alertes d'origine d'OrthoADVANCE restent toujours affichées."
+  },
+  "opt_about": {
+    "message": "À propos"
+  },
+  "opt_advanced": {
+    "message": "Avancé"
+  },
+  "opt_appearance": {
+    "message": "Apparence"
+  },
+  "opt_export": {
+    "message": "Exporter mes réglages"
+  },
+  "opt_exportBtn": {
+    "message": "Exporter"
+  },
+  "opt_export_help": {
+    "message": "Enregistre un fichier avec vos réglages et les adresses du cabinet (sans l'historique, sans le numéro de poste interne, sans aucune donnée de patient)."
+  },
+  "opt_exported": {
+    "message": "Réglages exportés"
+  },
+  "opt_general": {
+    "message": "Général"
+  },
+  "opt_general_intro": {
+    "message": "Interrupteur général et modules de Lumod. Les réglages techniques sont dans « Technique »."
+  },
+  "opt_import": {
+    "message": "Importer des réglages"
+  },
+  "opt_importBtn": {
+    "message": "Importer"
+  },
+  "opt_importDone": {
+    "message": "Réglages importés"
+  },
+  "opt_importIgnored_obsolete": {
+    "message": "réglage devenu inutile, ignoré"
+  },
+  "opt_importIgnored_removedSites": {
+    "message": "liste des sites désactivés ignorée : Appel rapide ne fonctionne plus que dans OrthoADVANCE"
+  },
+  "opt_importIgnored_tooLong": {
+    "message": "adresses du cabinet ignorées : texte trop long"
+  },
+  "opt_importIgnored_unknownModule": {
+    "message": "module inconnu, ignoré"
+  },
+  "opt_importIgnored_useConfigTxt": {
+    "message": "adresses OrthoADVANCE non importées : elles se règlent dans Options › Technique › « Modifier les adresses »"
+  },
+  "opt_importInvalid": {
+    "message": "Fichier non reconnu : ce n'est pas un fichier de réglages Lumod ou Appel rapide."
+  },
+  "opt_importJson": {
+    "message": "Fichier illisible (JSON non valide)."
+  },
+  "opt_importSource_appel_rapide": {
+    "message": "un fichier Appel rapide (converti)"
+  },
+  "opt_importSource_fiche_appelant": {
+    "message": "des réglages Fiche appelant (convertis)"
+  },
+  "opt_importSource_lumod": {
+    "message": "un fichier Lumod"
+  },
+  "opt_import_help": {
+    "message": "Accepte un fichier exporté par Lumod (réglages et adresses du cabinet ; le numéro de poste de ce poste est conservé), ou par l'ancienne extension Appel rapide (converti automatiquement)."
+  },
+  "opt_imported": {
+    "message": "Réglages importés depuis $1."
+  },
+  "opt_modLumodOff": {
+    "message": "Lumod est désactivé (onglet Général) : ce module n'agit pas pour l'instant."
+  },
+  "opt_modules": {
+    "message": "Modules"
+  },
+  "opt_navLabel": {
+    "message": "Sections des options"
+  },
+  "opt_pageTitle": {
+    "message": "Lumod — Options"
+  },
+  "opt_privacy": {
+    "message": "Confidentialité et mentions légales"
+  },
+  "opt_privacyOnline": {
+    "message": "Politique de confidentialité en ligne"
+  },
+  "opt_readLegal": {
+    "message": "Lire le texte complet"
+  },
+  "opt_resetModule": {
+    "message": "Rétablir les valeurs par défaut"
+  },
+  "opt_settings": {
+    "message": "Réglages"
+  },
+  "opt_technical": {
+    "message": "Technique"
+  },
+  "opt_technical_intro": {
+    "message": "Adresses du cabinet, outils de test et de dépannage. Rien à modifier en temps normal."
+  },
+  "opt_tools": {
+    "message": "Outils"
+  },
+  "opt_transfer": {
+    "message": "Importer / Exporter"
+  },
+  "popup_about": {
+    "message": "À propos"
+  },
+  "popup_offNote": {
+    "message": "Aucun module n'agit. Utilisez l'interrupteur en haut pour le réactiver."
+  },
+  "popup_options": {
+    "message": "Options"
+  },
+  "popup_paused": {
+    "message": "En pause"
+  },
+  "popup_privacy": {
+    "message": "Confidentialité"
+  },
+  "popup_setupInvalid": {
+    "message": "Une adresse OrthoADVANCE contient une erreur."
+  },
+  "popup_setupText": {
+    "message": "Indiquez les adresses OrthoADVANCE du cabinet pour commencer."
+  },
+  "popup_status_active": {
+    "message": "Lumod est actif"
+  },
+  "popup_status_none": {
+    "message": "Aucun module actif"
+  },
+  "popup_status_off": {
+    "message": "Lumod est désactivé"
+  },
+  "popup_status_setup": {
+    "message": "Configuration requise"
+  },
+  "privacy_short1": {
+    "message": "Lumod fonctionne uniquement dans votre navigateur : rien n'est envoyé à l'éditeur ni à un tiers."
+  },
+  "privacy_short2": {
+    "message": "Les seules requêtes réseau vont vers OrthoADVANCE, avec la session déjà ouverte de l'utilisateur."
+  },
+  "privacy_short3": {
+    "message": "Les réglages et les adresses du cabinet sont enregistrés dans Chrome et, si la synchronisation Chrome est activée, recopiés sur les postes du même compte Google. Le numéro de poste interne et l'historique des appels restent sur ce poste ; l'historique est effaçable à tout moment."
+  },
+  "privacy_short4": {
+    "message": "Aucun cookie lu, aucune télémétrie, aucune publicité. Aucune donnée de patient n'est enregistrée ni synchronisée."
+  },
+  "privacy_short5": {
+    "message": "Nom, date de naissance et alertes cliniques du patient sont lus à l'écran au moment où vous en avez besoin (bouton Copier, bandeau de vigilance), comme un numéro collé dans un champ téléphone si « Coller proprement » est activé : jamais enregistrés, jamais écrits dans les journaux, jamais envoyés."
+  },
+  "privacy_short6": {
+    "message": "Le diagnostic de dépannage est anonymisé (structure de la page seulement, chaque lettre remplacée) et va uniquement dans votre presse-papiers."
+  }
+}

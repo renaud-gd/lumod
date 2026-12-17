@@ -1,0 +1,40 @@
+<!doctype html>
+<!--
+  Lumod — popup de la barre d'outils : état de Lumod, recherche par numéro, derniers appels.
+  Les modules se gèrent uniquement dans les options.
+  @author Renaud Godefroid <renaud.godefroid.pro@outlook.com>
+  @copyright © 2026 Renaud Godefroid
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<html lang="fr" data-author="Renaud Godefroid <renaud.godefroid.pro@outlook.com>">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title data-i18n="extName">Lumod</title>
+  <link rel="stylesheet" href="../core/ui/base.css">
+  <link rel="stylesheet" href="../core/ui/pages.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body class="popup">
+  <header class="pop-head">
+    <img class="pop-head__logo" src="../icons/lumod.svg" width="36" height="36" alt="">
+    <div class="pop-head__title">
+      <h1 data-i18n="extName">Lumod</h1>
+      <p class="pop-head__version" id="version"></p>
+    </div>
+    <div id="master"></div>
+  </header>
+  <p class="pop-status" id="status" role="status"><span class="pop-status__dot" aria-hidden="true"></span><span id="statusText"></span></p>
+  <main class="pop-main">
+    <div id="banners"></div>
+    <div class="quick-list" id="quick"></div>
+  </main>
+  <footer class="pop-foot">
+    <a href="options.html" id="lnkOptions"><span data-i18n="popup_options"></span></a>
+    <a href="legal.html" id="lnkPrivacy"><span data-i18n="popup_privacy"></span></a>
+    <a href="options.html#about" id="lnkAbout"><span data-i18n="popup_about"></span></a>
+  </footer>
+</body>
+</html>

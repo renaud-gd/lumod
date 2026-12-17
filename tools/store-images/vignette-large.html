@@ -1,0 +1,33 @@
+<!doctype html>
+<!--
+  Lumod — grande vignette promotionnelle du Chrome Web Store (1400 × 560, facultative), outil de développement, non livré.
+  Capture réelle de la page « appel entrant » (données fictives). Puis « npm run store-images ».
+  @author Renaud Godefroid <renaud.godefroid.pro@outlook.com>
+  © 2026 Renaud Godefroid — licence AGPL-3.0-or-later (voir LICENSE).
+-->
+<html lang="fr"><head><meta charset="utf-8"><title>Grande vignette Lumod</title>
+<style>
+  html,body{margin:0;width:1400px;height:560px;overflow:hidden}
+  body{position:relative;color:#fff;font-family:-apple-system,"SF Pro Display","Inter","Segoe UI","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;
+    background:radial-gradient(700px 420px at 100% 0%,rgba(68,213,158,.32),rgba(68,213,158,0) 70%),linear-gradient(120deg,#0b4f5e 0%,#0f798c 50%,#16a3a6 100%)}
+  .wrap{position:absolute;left:84px;top:110px;width:520px}
+  .head{display:flex;align-items:center;gap:18px}
+  .tile{width:74px;height:74px;border-radius:18px;background:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.2)}
+  .tile img{width:54px;height:54px}
+  h1{margin:0;font-size:52px;font-weight:780;letter-spacing:-.015em}
+  p.tag{margin:30px 0 0;font-size:31px;font-weight:720;line-height:1.22}
+  p.list{margin:22px 0 0;font-size:18px;color:#d6f1f2;line-height:1.6}
+  .win{position:absolute;left:680px;top:70px;width:820px;border-radius:16px;overflow:hidden;background:#fff;transform:rotate(-2deg);
+    box-shadow:0 30px 70px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.2)}
+  .bar{display:flex;gap:8px;align-items:center;height:34px;padding:0 14px;background:#eef2f4}
+  .dot{width:11px;height:11px;border-radius:50%}.d1{background:#ff5f57}.d2{background:#febc2e}.d3{background:#28c840}
+  .win img{display:block;width:100%}
+</style></head>
+<body>
+<div class="wrap">
+  <div class="head"><div class="tile"><img src="{{LOGO}}" alt=""></div><h1>Lumod</h1></div>
+  <p class="tag">La fiche de l'appelant à l'écran, dès que le téléphone sonne.</p>
+  <p class="list">Appel en un clic · Rendez-vous du jour · Vigilance clinique<br>Pour OrthoADVANCE · Tout reste dans Chrome</p>
+</div>
+<div class="win"><div class="bar"><span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span></div><img src="{{SHOT}}" alt=""></div>
+</body></html>

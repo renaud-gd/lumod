@@ -1,0 +1,32 @@
+<!doctype html>
+<!--
+  Lumod — page d'options (sections générées à partir du registre des modules).
+  @author Renaud Godefroid <renaud.godefroid.pro@outlook.com>
+  @copyright © 2026 Renaud Godefroid
+  SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<html lang="fr" data-author="Renaud Godefroid <renaud.godefroid.pro@outlook.com>">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title data-i18n="opt_pageTitle">Lumod</title>
+  <link rel="icon" href="../icons/lumod-on-32.png">
+  <link rel="stylesheet" href="../core/ui/base.css">
+  <link rel="stylesheet" href="../core/ui/pages.css">
+  <script type="module" src="options.js"></script>
+</head>
+<body class="options">
+  <div class="opt-layout">
+    <aside class="opt-side">
+      <div class="opt-brand">
+        <img src="../icons/lumod.svg" width="32" height="32" alt="">
+        <div><p class="opt-brand__name" data-i18n="extName">Lumod</p><p class="muted" id="version"></p></div>
+      </div>
+      <nav class="opt-nav" role="tablist" aria-orientation="vertical" id="nav" data-i18n-attr="aria-label:opt_navLabel"></nav>
+    </aside>
+    <main class="opt-main" id="panels"></main>
+  </div>
+</body>
+</html>

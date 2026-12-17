@@ -1,0 +1,90 @@
+# ═══════════════════════════════════════════════════════════════════════
+#  Lumod : configuration du cabinet (EXEMPLE)
+# ═══════════════════════════════════════════════════════════════════════
+#
+#  Mode d'emploi
+#  1. Copiez ce fichier et nommez la copie exactement :  config.txt
+#     (dans le même dossier que celui-ci).
+#  2. Dans config.txt, remplacez les adresses d'exemple par celles du cabinet.
+#  3. Dans Chrome, ouvrez chrome://extensions et cliquez sur ⟳ sous Lumod
+#     (ou sur « Recharger la configuration » dans Lumod).
+#
+#  Règles
+#  - Une ligne par réglage, sous la forme :  nom = adresse
+#  - Les lignes qui commencent par # sont des commentaires (ignorées).
+#  - Seulement le début de l'adresse : https://… .orthoadvance.com
+#    sans rien après (pas de /chemin, pas de ?paramètres, pas de :port).
+#  - Plusieurs adresses pour un même réglage (second site, second compte) :
+#    séparez-les par des virgules, ou répétez la ligne (elles s'additionnent).
+#  - Majuscules, guillemets et barre oblique finale sont tolérés.
+#  - Lumod n'agit QUE sur les adresses écrites ici (Appel rapide, Fiche
+#    appelant, Vigilance clinique) : une autre page orthoadvance.com est ignorée.
+#  - config.txt reste sur ce poste ou sur le lecteur réseau : il n'est
+#    jamais envoyé nulle part, ni remplacé lors d'une mise à jour.
+
+
+# ───────────────────────────────────────────────────────────────────────
+#  1. Serveur de l'application OrthoADVANCE (l'« instance » du cabinet)
+# ───────────────────────────────────────────────────────────────────────
+#  Où la trouver : connectez-vous à OrthoADVANCE, ouvrez la recherche de
+#  patients et regardez la barre d'adresse. Recopiez le début jusqu'à
+#  « .orthoadvance.com » inclus (souvent un nom se terminant par « -app »).
+#  Sert à : chercher le patient quand un appel arrive (Fiche appelant),
+#  au rappel VoIP, et aux boutons de Lumod sur ces pages.
+#  Obligatoire pour le module Fiche appelant. Si vous en indiquez plusieurs,
+#  la première sert à la recherche.
+
+oa_url = https://exemple-app.orthoadvance.com
+
+
+# ───────────────────────────────────────────────────────────────────────
+#  2. Interface web classique OrthoADVANCE (« front1 »)
+# ───────────────────────────────────────────────────────────────────────
+#  Où la trouver : ouvrez une fiche patient (vues Secrétariat ou Clinique)
+#  et regardez la barre d'adresse (souvent un nom se terminant par
+#  « -front1 »).
+#  Sert à : bouton Copier, Vigilance clinique et Appel rapide sur ces pages,
+#  et « Créer un dossier » (la première adresse).
+#  Plusieurs adresses : séparées par des virgules, ou une ligne chacune
+#  (la forme numérotée oa_front_url_1, oa_front_url_2… reste acceptée).
+
+oa_front_url = https://exemple-front1.orthoadvance.com
+
+
+# ───────────────────────────────────────────────────────────────────────
+#  3. Nouvelle interface OrthoADVANCE (bêta, « front2 », vue « Pro2 »)
+# ───────────────────────────────────────────────────────────────────────
+#  Où la trouver : ouvrez une fiche dans la nouvelle interface (onglet dont
+#  le titre se termine par « Pro2 ») et regardez la barre d'adresse
+#  (souvent un nom se terminant par « -front2 »).
+#  Facultatif : laissez vide ou supprimez la ligne si vous ne l'utilisez pas.
+
+oa_front2_url = https://exemple-front2.orthoadvance.com
+
+
+# ───────────────────────────────────────────────────────────────────────
+#  4. Variable du softphone (numéro de l'appelant)
+# ───────────────────────────────────────────────────────────────────────
+#  Où la trouver : dans les réglages du softphone, à l'endroit où l'on
+#  configure le lien à ouvrir lors d'un appel. C'est le mot que le
+#  softphone remplace par le numéro de l'appelant (par exemple XXXXXX,
+#  %CALLERID%, {number}… selon le softphone).
+#  Sert à : afficher dans Lumod le lien complet, prêt à copier dans le
+#  softphone :  https://appelant.lumod/?phone=<cette variable>
+#  Facultatif : sans cette ligne, le lien est affiché avec XXXXXX.
+
+softphone_variable = XXXXXX
+
+
+# ───────────────────────────────────────────────────────────────────────
+#  5. Requête de rappel VoIP envoyée à OrthoADVANCE
+# ───────────────────────────────────────────────────────────────────────
+#  Sert à : l'option « Rappel VoIP » de Fiche appelant (désactivée par
+#  défaut). À chaque appel, Lumod envoie cette requête à OrthoADVANCE.
+#  Écrivez l'adresse complète. Deux repères sont remplacés par Lumod :
+#    {numero}  → le numéro de l'appelant (ex. +32470123456)
+#    {poste}   → votre numéro interne, réglé dans les options de Lumod
+#  Facultatif : sans cette ligne, Lumod utilise l'adresse standard
+#  d'OrthoADVANCE sur le serveur indiqué au n° 1 (celle ci-dessous).
+
+oa_callback_url = https://exemple-app.orthoadvance.com/apimobile/backend/v2/voip/providers/generic/callback?phone={numero}&internal_number={poste}

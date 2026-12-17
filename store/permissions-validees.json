@@ -1,0 +1,26 @@
+{
+  "_note": "Permissions, hôtes et correspondances validés par l'éditeur pour le Chrome Web Store. check-store bloque tout ce qui n'est pas dans cette liste. N'ajouter une entrée qu'après accord (besoin, alternatives, avertissement affiché par Chrome, nouvel examen, textes de justification et de confidentialité).",
+  "valide_pour": "3.2.0",
+  "valide_le": "2026-10-28",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "scripting"
+  ],
+  "optional_permissions": [],
+  "host_permissions": [
+    "https://*.orthoadvance.com/*",
+    "https://appelant.lumod/*",
+    "http://appelant.lumod/*",
+    "https://fiche-appelant.test/*",
+    "http://fiche-appelant.test/*"
+  ],
+  "optional_host_permissions": [],
+  "content_scripts_matches": [],
+  "web_accessible_matches": [
+    "https://appelant.lumod/*",
+    "http://appelant.lumod/*",
+    "https://fiche-appelant.test/*",
+    "http://fiche-appelant.test/*"
+  ]
+}

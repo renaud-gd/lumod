@@ -1,0 +1,15 @@
+name: Proposer une idée
+description: Une fonction qui ferait gagner du temps au cabinet.
+labels: [idée]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: La situation au cabinet
+      description: Que faites-vous aujourd'hui, et qu'est-ce qui prend du temps ?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Ce que Lumod pourrait faire

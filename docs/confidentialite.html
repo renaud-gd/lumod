@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité — Lumod</title>
+<meta name="description" content="Extension Chrome libre et gratuite pour OrthoADVANCE : la fiche de l'appelant avant de décrocher, appel en un clic, patients du jour, vigilance clinique. Aucune donnée envoyée.">
+<meta name="author" content="Renaud Godefroid">
+<meta property="og:title" content="Lumod — l'assistant du secrétariat pour OrthoADVANCE">
+<meta property="og:description" content="Extension Chrome libre et gratuite pour OrthoADVANCE : la fiche de l'appelant avant de décrocher, appel en un clic, patients du jour, vigilance clinique. Aucune donnée envoyée.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://renaud-gd.github.io/lumod/images/1-appel-entrant.png">
+<link rel="icon" href="images/lumod.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="images/lumod.svg" alt="" width="32" height="32">Lumod</a>
+<nav class="menu" aria-label="Menu">
+<a href="./#fonctions">Fonctions</a><a href="./#installation">Installation</a><a href="confidentialite.html" aria-current="page">Confidentialité</a><a href="https://github.com/renaud-gd/lumod">Code source</a>
+</nav>
+</div></header>
+<main id="contenu" class="doc">
+<h1>Politique de confidentialité</h1>
+<p class="meta">Lumod 4.0.0 · mise à jour le 17 décembre 2026 · <a href="https://github.com/renaud-gd/lumod/blob/main/PRIVACY.md">source</a></p>
+<p>Lumod fonctionne uniquement dans le navigateur Chrome du poste. Il inclut deux bibliothèques libres (licence MIT) qui fonctionnent dans Lumod sans rien télécharger ni envoyer : la base de numéros de téléphone libphonenumber-js (depuis la 3.5.0) et Mailcheck, qui repère les fautes de frappe dans les adresses e-mail (depuis la 3.6.0). Il n'a ni serveur, ni compte propre, ni télémétrie, ni publicité. Lumod n'est ni édité, ni approuvé par OrthoADVANCE : c'est une extension indépendante, compatible avec OrthoADVANCE.</p>
+<h2>Ce que Lumod lit</h2>
+<ul>
+<li><strong>Pages OrthoADVANCE des adresses configurées par le cabinet</strong>, et seulement celles-là :</li>
+<li>numéros de téléphone affichés (pour placer le bouton d'appel) ;</li>
+<li>nom et date de naissance du patient dans le bandeau, <strong>au moment d'un clic sur Copier</strong> ;</li>
+<li>alertes cliniques déjà affichées par OrthoADVANCE (bandeau Vigilance clinique). Seules les étiquettes d'alerte sont reprises ; aucun texte libre n'est analysé.</li>
+<li><strong>Résultats de recherche OrthoADVANCE</strong> quand le softphone ou la recherche manuelle demande un numéro, ou quand l'utilisateur cherche un nom ou une date de naissance dans Lumod (page de l'appelant ou pop-up). Le texte cherché reste dans la page ; il n'est ni conservé ni journalisé.</li>
+<li><strong>Patients du jour</strong> (4.0.0), à l'ouverture de la fenêtre de Lumod si ce réglage est activé (activé par défaut) : nom affiché, âge et heure du rendez-vous des patients attendus aujourd'hui, lus dans OrthoADVANCE. Les observations et commentaires du rendez-vous ne sont jamais lus. La liste n'est ni conservée, ni journalisée, ni envoyée.</li>
+<li><strong>Numéro collé dans un champ téléphone d'OrthoADVANCE</strong>, seulement si « Coller proprement les numéros » est activé (désactivé par défaut) : le texte collé est remis en forme dans le champ, au moment du collage. Il n'est ni conservé, ni journalisé, ni envoyé.</li>
+<li><strong>Adresse e-mail tapée dans une fiche d'OrthoADVANCE</strong>, seulement si « Repérer les fautes de frappe dans les e-mails » est activé sur ce poste (désactivé par défaut) : pendant la saisie, dès la première lettre après « @ », Lumod compare le domaine à une liste de domaines courants, dans la page, et propose sous le champ la fin du domaine (« jean@g » → « <a href="mailto:jean@gmail.com">jean@gmail.com</a> ») ou une correction (« gmial.com » → « gmail.com »). L'adresse n'est ni conservée, ni journalisée, ni envoyée.</li>
+<li><strong>Adresses du cabinet</strong> : enregistrées dans Chrome, ou à défaut le fichier config.txt du dossier de l'extension (installation depuis un dossier).</li>
+</ul>
+<h2>Ce que Lumod conserve</h2>
+<p>Dans le stockage de Chrome :</p>
+<ul>
+<li><strong>Réglages de Lumod et adresses OrthoADVANCE du cabinet.</strong> Si la synchronisation Chrome est activée, Chrome les recopie sur les postes connectés au même compte Google (stockage synchronisé de Chrome, <code>chrome.storage.sync</code>). Ils ne contiennent aucune donnée de patient.</li>
+<li><strong>Sur ce poste uniquement</strong> (jamais synchronisés) : numéro de poste interne (rappel VoIP), mode débogage, réglage « Repérer les fautes de frappe dans les e-mails », derniers numéros appelés avec Appel rapide (effaçables à tout moment ; historique désactivable).</li>
+<li><strong>Pendant la session</strong> : identifiant technique de l'onglet « fiche » et liste des hôtes validés (aucun contenu de page).</li>
+</ul>
+<p>Lumod <strong>ne conserve jamais</strong> le nom, la date de naissance ni les alertes cliniques d'un patient : ni dans le stockage, ni dans la synchronisation, ni dans les journaux (même en mode débogage), ni dans les fichiers exportés. Le numéro de l'appelant n'est écrit dans la console du navigateur qu'en mode débogage.</p>
+<h2>Ce que Lumod envoie</h2>
+<ul>
+<li>Uniquement des requêtes vers OrthoADVANCE (recherche d'un numéro ; depuis la 3.6.0, recherche par nom ou date de naissance tapés par l'utilisateur sur la page de l'appelant ou dans le pop-up ; rappel VoIP si activé), avec la session déjà ouverte de l'utilisateur.</li>
+<li>Rien à l'auteur, rien à un tiers. La synchronisation des réglages et des adresses est assurée par Chrome lui-même, avec le compte Google de l'utilisateur ; Lumod n'y ajoute aucun service.</li>
+</ul>
+<h2>Fichier exporté</h2>
+<p>« Exporter mes réglages » crée un fichier contenant les réglages communs et les adresses du cabinet. Il ne contient ni historique, ni numéro de poste interne, ni aucune donnée de patient.</p>
+<h2>Diagnostic de dépannage</h2>
+<p>Créé uniquement par un clic sur « Copier un diagnostic de la page ». Il décrit la <strong>structure</strong> de la page (balises, classes), chaque lettre étant remplacée par A ou a et chaque chiffre par 9 ; l'adresse est réduite au type d'hôte (application, front1, front2). Le texte va <strong>uniquement dans le presse-papiers</strong> : c'est vous qui décidez de le transmettre.</p>
+<h2>Contact</h2>
+<p>Renaud Godefroid — <a href="mailto:renaud.godefroid.pro@outlook.com">renaud.godefroid.pro@outlook.com</a>.</p>
+<p>© 2026 Renaud Godefroid — logiciel libre, licence AGPL-3.0-or-later.</p>
+</main>
+<footer><div class="wrap">
+<span>© 2026 Renaud Godefroid · Logiciel libre sous licence <a href="https://github.com/renaud-gd/lumod/blob/main/LICENSE">AGPL-3.0-or-later</a></span>
+<nav aria-label="Pied de page"><a href="confidentialite.html">Confidentialité</a><a href="mentions-legales.html">Mentions légales</a><a href="https://github.com/renaud-gd/lumod">GitHub</a><a href="https://github.com/renaud-gd/lumod/blob/main/extension/CHANGELOG.md">Nouveautés</a></nav>
+<p style="flex-basis:100%;margin:0">Lumod est une extension indépendante, ni éditée ni approuvée par l'éditeur d'OrthoADVANCE. OrthoADVANCE est une marque de son titulaire. Ce site n'utilise ni cookie, ni traceur, ni outil de mesure d'audience.</p>
+</div></footer>
+</body>
+</html>

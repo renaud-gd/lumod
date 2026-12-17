@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Faille de sécurité (signalement privé)
+    url: https://github.com/renaud-gd/lumod/security/advisories/new
+    about: Ne publiez pas une faille dans un ticket public.

@@ -1,0 +1,12 @@
+# Configuration propre au cabinet : jamais versionnée, jamais livrée.
+extension/config.txt
+node_modules/
+dist/
+test-results/
+.tmp/
+.DS_Store
+Thumbs.db
+desktop.ini
+# Paquets publiés et livrés : archivés sur le poste de l'auteur, pas dans le dépôt public.
+publiees/
+livraison/

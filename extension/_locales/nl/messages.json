@@ -1,0 +1,1460 @@
+{
+  "about_by": {
+    "message": "Ontworpen en ontwikkeld door $1"
+  },
+  "about_contact": {
+    "message": "Contact"
+  },
+  "about_country": {
+    "message": "België"
+  },
+  "about_independent": {
+    "message": "Lumod is een onafhankelijke extensie, compatibel met OrthoADVANCE: ze wordt niet uitgegeven of goedgekeurd door de uitgever van OrthoADVANCE. De vermelde merken behoren toe aan hun eigenaars."
+  },
+  "about_license": {
+    "message": "Vrije software, licentie $1"
+  },
+  "about_site": {
+    "message": "Website van Lumod"
+  },
+  "about_source": {
+    "message": "Broncode (GitHub)"
+  },
+  "about_sync": {
+    "message": "Instellingen en praktijkadressen: door Chrome gesynchroniseerd tussen computers met hetzelfde Google-account. Toestelnummer, foutopsporingsmodus en geschiedenis blijven op elke computer."
+  },
+  "about_tagline": {
+    "message": "Modulaire toolkit voor secretariaten die OrthoADVANCE gebruiken."
+  },
+  "about_thirdParty": {
+    "message": "Belsymbool: Material Symbols (Apache 2.0). Telefoonnummers van alle landen: libphonenumber-js (MIT), meegeleverd in Lumod. Zie THIRD_PARTY_NOTICES."
+  },
+  "action_title_notice": {
+    "message": "Lumod: configuratie aan te vullen"
+  },
+  "action_title_off": {
+    "message": "Lumod is uitgeschakeld"
+  },
+  "cfg_bannerInvalid": {
+    "message": "Ongeldige configuratie: corrigeer het aangegeven adres."
+  },
+  "cfg_bannerMissing": {
+    "message": "Configuratie ontbreekt: vul de OrthoADVANCE-adressen van de praktijk in."
+  },
+  "cfg_colKey": {
+    "message": "Instelling"
+  },
+  "cfg_colUse": {
+    "message": "Dient voor"
+  },
+  "cfg_colValue": {
+    "message": "Waarde"
+  },
+  "cfg_derived": {
+    "message": "afgeleid"
+  },
+  "cfg_ed_add": {
+    "message": "+ Een adres toevoegen"
+  },
+  "cfg_ed_advanced": {
+    "message": "Geavanceerde instellingen (optioneel)"
+  },
+  "cfg_ed_applied": {
+    "message": "Opgeslagen en toegepast"
+  },
+  "cfg_ed_appliedText": {
+    "message": "De nieuwe adressen zijn actief, ook in OrthoADVANCE-tabbladen die al open zijn. Chrome kopieert ze binnen enkele ogenblikken naar de andere computers met hetzelfde Google-account (bij de volgende start voor een uitgeschakelde computer)."
+  },
+  "cfg_ed_chooseOther": {
+    "message": "Het bestand kiezen…"
+  },
+  "cfg_ed_clear": {
+    "message": "In Chrome opgeslagen adressen wissen"
+  },
+  "cfg_ed_cleared": {
+    "message": "Adressen gewist"
+  },
+  "cfg_ed_copied": {
+    "message": "Tekst van config.txt gekopieerd"
+  },
+  "cfg_ed_copyFailed": {
+    "message": "Kopiëren mislukt"
+  },
+  "cfg_ed_copyText": {
+    "message": "De tekst kopiëren"
+  },
+  "cfg_ed_detect": {
+    "message": "Automatisch detecteren"
+  },
+  "cfg_ed_detectNone": {
+    "message": "Geen OrthoADVANCE-tabblad geopend"
+  },
+  "cfg_ed_detectNoneText": {
+    "message": "Open OrthoADVANCE in een ander tabblad (meld u aan) en klik daarna opnieuw op « Automatisch detecteren »."
+  },
+  "cfg_ed_detected": {
+    "message": "Adressen gedetecteerd: praktijk « $1 »"
+  },
+  "cfg_ed_detectedText": {
+    "message": "Lumod heeft ze gevonden in uw geopende OrthoADVANCE-tabbladen. Controleer ze en klik daarna op Opslaan."
+  },
+  "cfg_ed_download": {
+    "message": "config.txt downloaden"
+  },
+  "cfg_ed_downloaded": {
+    "message": "config.txt gedownload"
+  },
+  "cfg_ed_downloadedText": {
+    "message": "Reservekopie in config.txt-formaat. U kunt ze hier op elk moment opnieuw importeren, of in de map van Lumod plaatsen voor een installatie vanuit een map."
+  },
+  "cfg_ed_failed": {
+    "message": "Opslaan niet mogelijk"
+  },
+  "cfg_ed_failedText": {
+    "message": "Chrome kon de adressen niet opslaan. Er is niets gewijzigd. Probeer het zo meteen opnieuw, of download het bestand om een kopie te bewaren."
+  },
+  "cfg_ed_fromFile": {
+    "message": "Adressen gelezen uit config.txt"
+  },
+  "cfg_ed_fromFileText": {
+    "message": "Deze adressen komen uit het bestand config.txt in de map van Lumod. Met „Opslaan” worden ze in Chrome opgeslagen en naar de andere computers gekopieerd; config.txt dient dan alleen nog als reserve."
+  },
+  "cfg_ed_howTo": {
+    "message": "Eén keer volstaat: met hetzelfde Google-account aangemeld in Chrome (synchronisatie aan, „Extensies” en „Instellingen” aangevinkt) ontvangen de andere computers de adressen automatisch."
+  },
+  "cfg_ed_howToNoPicker": {
+    "message": "Deze browser kan niet rechtstreeks opslaan: download het bestand en plaats het in de map van Lumod (die met manifest.json) onder de naam config.txt."
+  },
+  "cfg_ed_ifEmpty": {
+    "message": "Indien leeg: $1"
+  },
+  "cfg_ed_import": {
+    "message": "config.txt importeren…"
+  },
+  "cfg_ed_importFailed": {
+    "message": "Bestand niet herkend"
+  },
+  "cfg_ed_importFailedText": {
+    "message": "Dit bestand bevat geen Lumod-adres (verwacht formaat: dat van config.txt, bv. „oa_url = https://….orthoadvance.com”). Er is niets gewijzigd."
+  },
+  "cfg_ed_imported": {
+    "message": "Bestand geïmporteerd"
+  },
+  "cfg_ed_importedText": {
+    "message": "De adressen uit „$1” zijn hierboven ingevuld. Controleer ze en klik op „Opslaan”."
+  },
+  "cfg_ed_intro": {
+    "message": "Wijzig hier de adressen van de praktijk. Elk adres wordt tijdens het typen gecontroleerd."
+  },
+  "cfg_ed_lbl_oa_callback_url": {
+    "message": "VoIP-terugbelverzoek"
+  },
+  "cfg_ed_lbl_oa_front2_url": {
+    "message": "Bèta-webinterface"
+  },
+  "cfg_ed_lbl_oa_front_url": {
+    "message": "Webinterface (klassiek)"
+  },
+  "cfg_ed_lbl_oa_url": {
+    "message": "Applicatieserver"
+  },
+  "cfg_ed_lbl_softphone_variable": {
+    "message": "Softphonevariabele"
+  },
+  "cfg_ed_newFile": {
+    "message": "Geen adres opgeslagen"
+  },
+  "cfg_ed_newFileText": {
+    "message": "Vul de adressen in (of importeer een config.txt-bestand) en sla op."
+  },
+  "cfg_ed_notLumod": {
+    "message": "Dit is niet het config.txt van Lumod"
+  },
+  "cfg_ed_notLumodText": {
+    "message": "Het bestand „$1” komt niet overeen met de configuratie die Lumod gebruikt: er werd niets geschreven. Klik op „Het bestand kiezen…” en selecteer config.txt in de map van Lumod (die met manifest.json)."
+  },
+  "cfg_ed_otherFile": {
+    "message": "Opgeslagen, maar niet in het bestand dat Lumod leest"
+  },
+  "cfg_ed_otherFileText": {
+    "message": "Het bestand „$1” werd geschreven, maar Lumod leest nog steeds het oude config.txt. Klik op „Het bestand kiezen…” en selecteer config.txt in de map van Lumod (die met manifest.json)."
+  },
+  "cfg_ed_preview": {
+    "message": "Opgeslagen tekst bekijken"
+  },
+  "cfg_ed_remove": {
+    "message": "Dit adres verwijderen"
+  },
+  "cfg_ed_required": {
+    "message": "verplicht"
+  },
+  "cfg_ed_save": {
+    "message": "Opslaan"
+  },
+  "cfg_ed_simpleBad": {
+    "message": "Adres niet herkend: plak het adres van een OrthoADVANCE-pagina van de praktijk, bijvoorbeeld https://exemple-front1.orthoadvance.com/…"
+  },
+  "cfg_ed_simpleHelp": {
+    "message": "Eén adres volstaat: plak het adres van eender welke OrthoADVANCE-pagina van de praktijk (oude of nieuwe versie), of klik op « Automatisch detecteren » met OrthoADVANCE open in een ander tabblad. Lumod vindt de rest zelf."
+  },
+  "cfg_ed_simpleLabel": {
+    "message": "OrthoADVANCE-adres van de praktijk"
+  },
+  "cfg_ed_simpleOk": {
+    "message": "Herkend: server $1 · interface $2 · nieuwe versie $3"
+  },
+  "cfg_ed_title": {
+    "message": "De adressen wijzigen"
+  },
+  "cfg_ed_tooLong": {
+    "message": "De tekst is te lang om in Chrome op te slaan (maximaal 7.000 tekens). Verwijder overbodige opmerkingen of adressen."
+  },
+  "cfg_err_badDomain": {
+    "message": "het adres moet eindigen op .orthoadvance.com"
+  },
+  "cfg_err_badUrl": {
+    "message": "ongeldig adres"
+  },
+  "cfg_err_badVariable": {
+    "message": "ongeldige variabele (zonder spaties of & # ? =)"
+  },
+  "cfg_err_credentials": {
+    "message": "het adres mag geen gebruikersnaam of wachtwoord bevatten"
+  },
+  "cfg_err_duplicate": {
+    "message": "twee keer opgegeven: de laatste waarde wordt gebruikt"
+  },
+  "cfg_err_empty": {
+    "message": "lege waarde"
+  },
+  "cfg_err_notHttps": {
+    "message": "het adres moet beginnen met https://"
+  },
+  "cfg_err_path": {
+    "message": "enkel het domein: niets na .orthoadvance.com"
+  },
+  "cfg_err_placeholders": {
+    "message": "het adres moet {numero} en {poste} bevatten"
+  },
+  "cfg_err_port": {
+    "message": "het adres mag geen poort bevatten"
+  },
+  "cfg_err_query": {
+    "message": "geen parameters (?…) of # in het adres"
+  },
+  "cfg_err_syntax": {
+    "message": "regel niet begrepen (verwacht: naam = waarde)"
+  },
+  "cfg_err_unknownKey": {
+    "message": "onbekende instelling, genegeerd"
+  },
+  "cfg_host_absent": {
+    "message": "Ontbreekt"
+  },
+  "cfg_host_derived": {
+    "message": "Afgeleid"
+  },
+  "cfg_host_ignored": {
+    "message": "Genegeerd"
+  },
+  "cfg_host_ignored_help": {
+    "message": "hierboven al vermeld"
+  },
+  "cfg_host_invalid": {
+    "message": "Ongeldig"
+  },
+  "cfg_host_valid": {
+    "message": "Geldig"
+  },
+  "cfg_hosts_count": {
+    "message": "$1 in gebruik"
+  },
+  "cfg_hosts_title": {
+    "message": "OrthoADVANCE-hosts"
+  },
+  "cfg_intro": {
+    "message": "De OrthoADVANCE-adressen van de praktijk worden in Chrome opgeslagen en automatisch gekopieerd naar computers die met hetzelfde Google-account zijn aangemeld (Chrome-synchronisatie). Ze bevatten geen patiëntgegevens."
+  },
+  "cfg_keyMissing": {
+    "message": "ontbreekt (nodig voor: $1)"
+  },
+  "cfg_legacyHint": {
+    "message": "Waarde uit de vorige versie, over te nemen:"
+  },
+  "cfg_legacyTitle": {
+    "message": "Adressen bewaard door de vroegere extensie Fiche appelant (ter informatie)"
+  },
+  "cfg_oa_callback_url": {
+    "message": "Adres van het VoIP-terugbelverzoek naar OrthoADVANCE, met {numero} en {poste}."
+  },
+  "cfg_oa_front2_url": {
+    "message": "Nieuwe OrthoADVANCE-webinterface (bèta, \"front2\"); optioneel, meerdere adressen mogelijk."
+  },
+  "cfg_oa_front_url": {
+    "message": "Klassieke OrthoADVANCE-webinterface (\"front1\", \"Dossier aanmaken\"); meerdere adressen mogelijk."
+  },
+  "cfg_oa_url": {
+    "message": "OrthoADVANCE-toepassing van de praktijk (patiënten zoeken, VoIP-terugbelverzoek); meerdere adressen mogelijk, het eerste dient voor het zoeken."
+  },
+  "cfg_problemLine": {
+    "message": "Regel $1 — $2"
+  },
+  "cfg_readAt": {
+    "message": "Gelezen op $1"
+  },
+  "cfg_reload": {
+    "message": "Configuratie herladen"
+  },
+  "cfg_reloaded": {
+    "message": "Configuratie herladen"
+  },
+  "cfg_setup_btn": {
+    "message": "Instellen"
+  },
+  "cfg_setup_done": {
+    "message": "Klaar: Lumod is ingesteld. Deze adressen blijven wijzigbaar in Opties › Technisch."
+  },
+  "cfg_setup_intro": {
+    "message": "Lumod heeft de OrthoADVANCE-adressen van de praktijk nog niet. Vul ze hieronder in (of importeer een config.txt-bestand) en sla op: ze worden gekopieerd naar de andere computers met hetzelfde Google-account en er wordt niets meer gevraagd."
+  },
+  "cfg_setup_invalid": {
+    "message": "De configuratie bevat een fout: corrigeer het rood gemarkeerde adres hieronder en sla op."
+  },
+  "cfg_setup_title": {
+    "message": "Lumod instellen"
+  },
+  "cfg_softphone_variable": {
+    "message": "Variabele die de softphone in de link vervangt door het nummer van de beller."
+  },
+  "cfg_source_chrome": {
+    "message": "Bron: adressen opgeslagen in Chrome (gesynchroniseerd tussen computers)."
+  },
+  "cfg_source_file": {
+    "message": "Bron: bestand config.txt in de map van Lumod (geen adres opgeslagen in Chrome)."
+  },
+  "cfg_state_empty": {
+    "message": "Leeg"
+  },
+  "cfg_state_invalid": {
+    "message": "Ongeldig"
+  },
+  "cfg_state_missing": {
+    "message": "Ontbreekt"
+  },
+  "cfg_state_ok": {
+    "message": "Gelezen"
+  },
+  "cfg_title": {
+    "message": "Configuratie van de praktijk"
+  },
+  "cfg_valueMissingOptional": {
+    "message": "ontbreekt (optioneel)"
+  },
+  "cfg_valueMissingRequired": {
+    "message": "ontbreekt (verplicht)"
+  },
+  "common_cancel": {
+    "message": "Annuleren"
+  },
+  "common_confirm": {
+    "message": "Bevestigen"
+  },
+  "common_copyFailed": {
+    "message": "Kopiëren mislukt"
+  },
+  "common_invalidValue": {
+    "message": "Ongeldige waarde: ze wordt niet opgeslagen."
+  },
+  "common_off": {
+    "message": "Uit"
+  },
+  "common_ok": {
+    "message": "OK"
+  },
+  "common_on": {
+    "message": "Aan"
+  },
+  "common_problem": {
+    "message": "Controleren"
+  },
+  "common_saved": {
+    "message": "Opgeslagen"
+  },
+  "common_version": {
+    "message": "Versie $1"
+  },
+  "copy_action_both": {
+    "message": "naam + datum"
+  },
+  "copy_action_date": {
+    "message": "datum"
+  },
+  "copy_action_name": {
+    "message": "naam"
+  },
+  "copy_combo_click": {
+    "message": "Klik"
+  },
+  "copy_combo_cmdShift": {
+    "message": "⌘ Cmd + Shift + klik"
+  },
+  "copy_combo_ctrlShift": {
+    "message": "Ctrl + Shift + klik"
+  },
+  "copy_combo_shift": {
+    "message": "Shift + klik"
+  },
+  "copy_done_both": {
+    "message": "Naam + datum gekopieerd"
+  },
+  "copy_done_date": {
+    "message": "Datum gekopieerd"
+  },
+  "copy_done_name": {
+    "message": "Naam gekopieerd"
+  },
+  "copy_failed": {
+    "message": "Kopiëren mislukt"
+  },
+  "copy_title": {
+    "message": "Kopiëren"
+  },
+  "copy_unavailable": {
+    "message": "Informatie onleesbaar: er werd niets gekopieerd"
+  },
+  "core_copyNational": {
+    "message": "Nummers gekopieerd zonder landcode"
+  },
+  "core_copyNational_frequent": {
+    "message": "Buurlanden"
+  },
+  "core_copyNational_help": {
+    "message": "Nummers uit dit land worden gekopieerd zonder landcode (0470 12 34 56). Met landcode kopiëren: Shift + klik op “Nummer kopiëren”, Ctrl + Shift + klik op een belknop. Buitenlandse nummers houden altijd hun landcode."
+  },
+  "core_copyNational_none": {
+    "message": "Geen (altijd de landcode)"
+  },
+  "core_copyNational_others": {
+    "message": "Alle landen"
+  },
+  "core_debug": {
+    "message": "Foutopsporingsmodus"
+  },
+  "core_debug_help": {
+    "message": "Schrijft diagnose-informatie naar de browserconsole (F12). Normaal uitgeschakeld laten."
+  },
+  "core_enabled": {
+    "message": "Lumod inschakelen"
+  },
+  "core_enabled_help": {
+    "message": "Uitgeschakeld heeft Lumod geen enkel effect: geen knoppen, geen opzoekingen."
+  },
+  "core_theme": {
+    "message": "Thema"
+  },
+  "core_theme_auto": {
+    "message": "Automatisch"
+  },
+  "core_theme_dark": {
+    "message": "Donker"
+  },
+  "core_theme_help": {
+    "message": "Uiterlijk van de pagina's van Lumod. \"Automatisch\" volgt de instelling van uw computer."
+  },
+  "core_theme_light": {
+    "message": "Licht"
+  },
+  "diag_button": {
+    "message": "Een paginadiagnose kopiëren (enkel klembord)"
+  },
+  "diag_copied": {
+    "message": "Diagnose naar het klembord gekopieerd"
+  },
+  "diag_error": {
+    "message": "Diagnose niet mogelijk op deze pagina."
+  },
+  "diag_help": {
+    "message": "Als een knop van Lumod niet verschijnt in OrthoADVANCE, verkeerde tekst kopieert of als de waarschuwingsbalk niet verschijnt: open de betrokken fiche, kom hier terug, klik op de knop en plak het resultaat naar de auteur."
+  },
+  "diag_noTab": {
+    "message": "Open eerst een OrthoADVANCE-fiche (op een geconfigureerd adres)."
+  },
+  "diag_point1": {
+    "message": "Enkel de structuur van de pagina wordt gekopieerd (tags, klassen): elke letter wordt A of a, elk cijfer 9. Geen leesbare naam, datum of waarschuwing."
+  },
+  "diag_point2": {
+    "message": "Het adres wordt beperkt tot het type server (toepassing, front1, front2), zonder domeinnaam of dossiernummer."
+  },
+  "diag_point3": {
+    "message": "Er wordt niets verstuurd: de tekst gaat enkel naar het klembord, en enkel wanneer u klikt."
+  },
+  "diag_title": {
+    "message": "Probleemoplossing"
+  },
+  "extDescription": {
+    "message": "Bellerfiche, bellen met één klik, patiënt kopiëren en klinische waakzaamheid voor OrthoADVANCE. Alles blijft in Chrome."
+  },
+  "extName": {
+    "message": "Lumod"
+  },
+  "kind_fixed": {
+    "message": "Vast"
+  },
+  "kind_mobile": {
+    "message": "Gsm"
+  },
+  "legal_diag_text": {
+    "message": "Alleen aangemaakt door te klikken op „Een paginadiagnose kopiëren”. Ze beschrijft de structuur van de pagina (tags, klassen), waarbij elke letter door A of a en elk cijfer door 9 wordt vervangen; het adres wordt herleid tot het type host. De tekst gaat alleen naar het klembord: u beslist zelf of u ze doorgeeft."
+  },
+  "legal_diag_title": {
+    "message": "Diagnose voor probleemoplossing"
+  },
+  "legal_export_text": {
+    "message": "„Mijn instellingen exporteren” maakt een bestand met de gedeelde instellingen en de praktijkadressen, zonder geschiedenis, zonder intern toestelnummer en zonder patiëntgegevens."
+  },
+  "legal_export_title": {
+    "message": "Geëxporteerd bestand"
+  },
+  "legal_intro": {
+    "message": "Lumod werkt uitsluitend in de Chrome-browser. Er is geen server, geen eigen account, geen telemetrie en geen reclame. Deze pagina beschrijft precies wat Lumod leest, bewaart en verstuurt."
+  },
+  "legal_pageTitle": {
+    "message": "Privacy en juridische vermeldingen"
+  },
+  "legal_perm_dnr": {
+    "message": "Doorverwijzing van links: de zoekpagina van Lumod tonen wanneer de telefoniesoftware de link appelant.lumod opent, zonder netwerkverzoek naar die link."
+  },
+  "legal_perm_hosts": {
+    "message": "Toegang tot *.orthoadvance.com-sites (in de praktijk beperkt tot de ingestelde adressen) en tot de links appelant.lumod en fiche-appelant.test van de telefoniesoftware. Geen toegang tot andere sites, geschiedenis of cookies."
+  },
+  "legal_perm_scripting": {
+    "message": "Scripts: de knoppen en de balk toevoegen aan OrthoADVANCE-pagina's op de ingestelde adressen, en alleen die."
+  },
+  "legal_perm_storage": {
+    "message": "Opslag: instellingen en praktijkadressen (gesynchroniseerd door Chrome), toestelnummer en geschiedenis (op deze computer)."
+  },
+  "legal_perm_title": {
+    "message": "Gevraagde machtigingen"
+  },
+  "legal_read_1": {
+    "message": "OrthoADVANCE-pagina's op de adressen die de praktijk heeft ingesteld, en alleen die: getoonde telefoonnummers (belknop), naam en geboortedatum van de patiënt in de balk bij een klik op Kopiëren, klinische waarschuwingen die OrthoADVANCE al toont (balk Klinische waakzaamheid). Vrije tekst wordt niet geanalyseerd."
+  },
+  "legal_read_2": {
+    "message": "Zoekresultaten van OrthoADVANCE, wanneer een oproep binnenkomt via de link van de telefoniesoftware of bij een handmatige zoekopdracht, en de lijst van patiënten van vandaag (naam, leeftijd, uur van de afspraak) bij het openen van het Lumod-venster, als die instelling aan staat. Niets daarvan wordt bewaard."
+  },
+  "legal_read_3": {
+    "message": "De praktijkadressen: opgeslagen in Chrome, of anders het bestand config.txt in de map van de extensie (installatie vanuit een map)."
+  },
+  "legal_read_4": {
+    "message": "Alleen als u ze inschakelt (standaard uit): het nummer dat in een telefoonveld van OrthoADVANCE wordt geplakt (“Nummers netjes plakken”), en het e-mailadres dat in een fiche wordt getypt (“Tikfouten in e-mailadressen opsporen”, een instelling per computer), om ze in het veld netjes te maken. Er wordt niets bewaard of verzonden."
+  },
+  "legal_read_title": {
+    "message": "Wat Lumod leest"
+  },
+  "legal_send_1": {
+    "message": "Alleen verzoeken naar OrthoADVANCE, met de reeds geopende sessie van de gebruiker: zoeken naar het nummer van de beller (of naar de naam of geboortedatum die u in Lumod typt: bellerpagina of pop-up) en, als u het inschakelt, het VoIP-terugbelverzoek (nummer van de beller en toestelnummer)."
+  },
+  "legal_send_2": {
+    "message": "Niets naar de auteur, niets naar derden. Er worden geen gegevens verkocht of voor andere doeleinden gebruikt. De synchronisatie van instellingen gebeurt door Chrome zelf, met uw Google-account."
+  },
+  "legal_send_title": {
+    "message": "Wat Lumod verstuurt"
+  },
+  "legal_store_1": {
+    "message": "Instellingen van Lumod en de OrthoADVANCE-adressen van de praktijk, in de opslag van Chrome. Als Chrome-synchronisatie aan staat, kopieert Chrome ze naar computers die met hetzelfde Google-account zijn aangemeld. Ze bevatten geen patiëntgegevens."
+  },
+  "legal_store_2": {
+    "message": "Alleen op deze computer (nooit gesynchroniseerd): intern toestelnummer (VoIP-terugbelverzoek), foutopsporingsmodus, instelling voor tikfouten in e-mails, laatst gebelde nummers met Snel bellen (altijd te wissen; geschiedenis uit te schakelen)."
+  },
+  "legal_store_3": {
+    "message": "Tijdens de sessie: technische identificatie van het tabblad „fiche” en lijst van gevalideerde hosts (geen pagina-inhoud)."
+  },
+  "legal_store_4": {
+    "message": "Nooit: naam, geboortedatum of klinische waarschuwingen van een patiënt worden nooit opgeslagen, gesynchroniseerd, gelogd (ook niet in foutopsporingsmodus) of geëxporteerd. Het nummer van de beller verschijnt alleen in foutopsporingsmodus in de browserconsole."
+  },
+  "legal_store_title": {
+    "message": "Wat Lumod bewaart"
+  },
+  "legal_summary_title": {
+    "message": "In het kort"
+  },
+  "legal_terms_aid": {
+    "message": "Lumod is een hulpmiddel bij het gebruik van OrthoADVANCE, geleverd zoals het is: het vervangt de officiële weergave van OrthoADVANCE niet, die altijd voorrang heeft (in het bijzonder voor klinische waarschuwingen)."
+  },
+  "legal_terms_author": {
+    "message": "Auteur: Renaud Godefroid (België), © 2026. Lumod is vrije software: de code wordt gepubliceerd onder de GNU Affero General Public License, versie 3 of later (AGPL-3.0-or-later). Iedereen mag hem gebruiken, bestuderen, wijzigen en herverdelen, op voorwaarde dat de code van elke gewijzigde versie, ook wanneer die via een netwerk wordt gebruikt, onder dezelfde licentie wordt gepubliceerd en de naam van de auteur behouden blijft. De naam « Lumod » en de logo's vallen niet onder deze licentie en blijven voorbehouden aan de auteur."
+  },
+  "legal_terms_brands": {
+    "message": "OrthoADVANCE is een merk van de eigenaar ervan. Lumod is een onafhankelijke extensie, niet uitgegeven of goedgekeurd door de uitgever van OrthoADVANCE."
+  },
+  "legal_terms_third": {
+    "message": "Componenten van derden: glyph van de telefoonhoorn uit Material Symbols (Google, Apache 2.0-licentie); telefoonnummers van alle landen: libphonenumber-js (MIT-licentie), meegeleverd in Lumod.; tikfouten in e-mails: Mailcheck (MIT-licentie), meegeleverd in Lumod"
+  },
+  "legal_terms_title": {
+    "message": "Juridische vermeldingen"
+  },
+  "legal_updated": {
+    "message": "bijgewerkt op 17 december 2026"
+  },
+  "mod_callerFile_absentText": {
+    "message": "Er werd geen nummer ontvangen in het adres. Controleer de link in de softphone (zie opties) of zoek handmatig."
+  },
+  "mod_callerFile_absentTitle": {
+    "message": "Nummer ontbreekt of is onleesbaar"
+  },
+  "mod_callerFile_appts": {
+    "message": "$1 komende afspraken"
+  },
+  "mod_callerFile_birthAge": {
+    "message": "$1 · $2 jaar"
+  },
+  "mod_callerFile_bringToFront": {
+    "message": "Het tabblad bij elke oproep naar voren halen"
+  },
+  "mod_callerFile_bringToFront_help": {
+    "message": "De fiche van de beller verschijnt voor u zodra de softphone de oproep doorstuurt. Als het systeem Chrome belet naar voren te komen, wordt het tabblad geselecteerd en knippert Chrome in de taakbalk (Windows) of springt het in het Dock (Mac)."
+  },
+  "mod_callerFile_cbFailedCode": {
+    "message": "Mislukt (code $1)."
+  },
+  "mod_callerFile_cbReasonConfig": {
+    "message": "Terugbeladres ontbreekt in de configuratie."
+  },
+  "mod_callerFile_cbReasonError": {
+    "message": "Onverwachte fout."
+  },
+  "mod_callerFile_cbReasonInactive": {
+    "message": "De module is uitgeschakeld of gepauzeerd."
+  },
+  "mod_callerFile_cbReasonNumber": {
+    "message": "Onleesbaar testnummer."
+  },
+  "mod_callerFile_cbReasonPoste": {
+    "message": "Vul eerst het toestelnummer in."
+  },
+  "mod_callerFile_cbSent": {
+    "message": "Verstuurd (code $1)."
+  },
+  "mod_callerFile_cbTimeout": {
+    "message": "Mislukt: tijd verstreken."
+  },
+  "mod_callerFile_cbUnreachable": {
+    "message": "Mislukt: OrthoADVANCE onbereikbaar."
+  },
+  "mod_callerFile_configTitle": {
+    "message": "Configuratie aan te vullen"
+  },
+  "mod_callerFile_copied": {
+    "message": "Gekopieerd: $1"
+  },
+  "mod_callerFile_copyLink": {
+    "message": "Link kopiëren"
+  },
+  "mod_callerFile_copyNumber": {
+    "message": "Nummer kopiëren"
+  },
+  "mod_callerFile_copyNumberHint": {
+    "message": "Shift + klik: met landcode"
+  },
+  "mod_callerFile_createContact": {
+    "message": "Contact aanmaken"
+  },
+  "mod_callerFile_createCorrespondant": {
+    "message": "Correspondent aanmaken"
+  },
+  "mod_callerFile_createFile": {
+    "message": "Dossier aanmaken"
+  },
+  "mod_callerFile_createHint": {
+    "message": "Het nummer wordt ingevuld in \"Portable\" (dossier, correspondent) of \"Tél. travail\" (contact)."
+  },
+  "mod_callerFile_createHintFixed": {
+    "message": "Vast nummer: het wordt ingevuld in \"Tél. Domicile\" (dossier) of \"Tél. Travail\" (correspondent, contact)."
+  },
+  "mod_callerFile_desc": {
+    "message": "Opent de fiche van de bellende patiënt, rechtstreeks vanuit de softphone."
+  },
+  "mod_callerFile_diag": {
+    "message": "Diagnose"
+  },
+  "mod_callerFile_diagBtn": {
+    "message": "Diagnose starten"
+  },
+  "mod_callerFile_diagOa_config": {
+    "message": "OrthoADVANCE-adres ontbreekt in de configuratie."
+  },
+  "mod_callerFile_diagOa_format": {
+    "message": "Onverwacht antwoord: OrthoADVANCE is misschien gewijzigd."
+  },
+  "mod_callerFile_diagOa_http": {
+    "message": "OrthoADVANCE antwoordde met een fout."
+  },
+  "mod_callerFile_diagOa_login": {
+    "message": "Niet aangemeld bij OrthoADVANCE: open OrthoADVANCE en meld u aan."
+  },
+  "mod_callerFile_diagOa_network": {
+    "message": "OrthoADVANCE is onbereikbaar (verbinding of adres)."
+  },
+  "mod_callerFile_diagOa_ok": {
+    "message": "OrthoADVANCE-sessie geldig, zoekfunctie bereikbaar."
+  },
+  "mod_callerFile_diagOa_timeout": {
+    "message": "OrthoADVANCE antwoordt niet (tijd verstreken)."
+  },
+  "mod_callerFile_diagRuleKo": {
+    "message": "De link van de softphone wordt niet verwerkt: laad de extensie opnieuw (⟳)."
+  },
+  "mod_callerFile_diagRuleOk": {
+    "message": "De link van de softphone wordt door Lumod verwerkt."
+  },
+  "mod_callerFile_diagRunning": {
+    "message": "Bezig met controleren…"
+  },
+  "mod_callerFile_diagVersion": {
+    "message": "Lumod versie $1."
+  },
+  "mod_callerFile_diag_help": {
+    "message": "Controleert of alles in orde is (handig bij een probleem)."
+  },
+  "mod_callerFile_due": {
+    "message": "Te betalen: $1"
+  },
+  "mod_callerFile_errCode": {
+    "message": "Antwoordcode: $1"
+  },
+  "mod_callerFile_err_format_text": {
+    "message": "De ontvangen pagina heeft niet de verwachte vorm (OrthoADVANCE is misschien gewijzigd). Zoek rechtstreeks in OrthoADVANCE en controleer de identiteit van de patiënt."
+  },
+  "mod_callerFile_err_format_title": {
+    "message": "Onverwacht antwoord"
+  },
+  "mod_callerFile_err_http_text": {
+    "message": "De server antwoordde met een fout. Probeer zo dadelijk opnieuw, of zoek rechtstreeks in OrthoADVANCE."
+  },
+  "mod_callerFile_err_http_title": {
+    "message": "OrthoADVANCE gaf een fout terug"
+  },
+  "mod_callerFile_err_login_hint": {
+    "message": "Sneltoets: C kopieert het nummer (Shift + C: met landcode)."
+  },
+  "mod_callerFile_err_login_text": {
+    "message": "Lumod kan het dossier niet opzoeken zonder uw OrthoADVANCE-sessie. U kunt het nummer al kopiëren; meld u aan en kom hier terug: de zoekopdracht wordt vanzelf hervat."
+  },
+  "mod_callerFile_err_login_title": {
+    "message": "U bent niet aangemeld bij OrthoADVANCE"
+  },
+  "mod_callerFile_err_network_text": {
+    "message": "OrthoADVANCE kon niet bereikt worden. Controleer de internetverbinding en probeer opnieuw."
+  },
+  "mod_callerFile_err_network_title": {
+    "message": "OrthoADVANCE is onbereikbaar"
+  },
+  "mod_callerFile_err_timeout_text": {
+    "message": "De zoekopdracht duurde langer dan 8 seconden. Probeer opnieuw, of zoek rechtstreeks in OrthoADVANCE."
+  },
+  "mod_callerFile_err_timeout_title": {
+    "message": "OrthoADVANCE antwoordt niet"
+  },
+  "mod_callerFile_foundMany": {
+    "message": "$1 dossiers gevonden"
+  },
+  "mod_callerFile_foundOne": {
+    "message": "1 dossier gevonden"
+  },
+  "mod_callerFile_internalNumber": {
+    "message": "Toestelnummer om te verwittigen"
+  },
+  "mod_callerFile_internalNumber_help": {
+    "message": "Vereist voor het VoIP-terugbelverzoek: zonder toestel wordt niets verstuurd (anders kan OrthoADVANCE de hele praktijk verwittigen). Enkel cijfers en + * #."
+  },
+  "mod_callerFile_internalNumber_ph": {
+    "message": "Bv. 101"
+  },
+  "mod_callerFile_likely": {
+    "message": "Waarschijnlijk"
+  },
+  "mod_callerFile_linkCopied": {
+    "message": "Link gekopieerd"
+  },
+  "mod_callerFile_linkStep1": {
+    "message": "Klik op \"Link kopiëren\"."
+  },
+  "mod_callerFile_linkStep2": {
+    "message": "Plak hem in de instellingen van de softphone, op de plaats voor de link die bij een inkomende oproep opent."
+  },
+  "mod_callerFile_linkStep3": {
+    "message": "Controleer dat Chrome de standaardbrowser van de computer is en voer een testoproep uit."
+  },
+  "mod_callerFile_linkTitle": {
+    "message": "Link om in de softphone in te stellen"
+  },
+  "mod_callerFile_linkVariableHint": {
+    "message": "Vervang XXXXXX door de variabele van het bellernummer van uw softphone, of stel ze eenmalig in onder Technisch › “Adressen wijzigen” (softphone_variable)."
+  },
+  "mod_callerFile_listHint": {
+    "message": "↑ ↓ kiezen · Enter openen · 1 tot 9 directe toegang · C nummer kopiëren · Ctrl/Cmd + klik nieuw tabblad"
+  },
+  "mod_callerFile_loading": {
+    "message": "Dossier zoeken…"
+  },
+  "mod_callerFile_lumodOffTitle": {
+    "message": "Lumod is uitgeschakeld"
+  },
+  "mod_callerFile_manualSubmit": {
+    "message": "Zoeken"
+  },
+  "mod_callerFile_manualTitle": {
+    "message": "Een dossier zoeken"
+  },
+  "mod_callerFile_maskedText": {
+    "message": "De beller heeft zijn nummer verborgen, of het ontvangen nummer kon niet gelezen worden. Er werd niet gezocht."
+  },
+  "mod_callerFile_maskedTitle": {
+    "message": "Verborgen of onleesbaar nummer"
+  },
+  "mod_callerFile_moduleOffTitle": {
+    "message": "Fiche van de beller is uitgeschakeld"
+  },
+  "mod_callerFile_name": {
+    "message": "Fiche van de beller"
+  },
+  "mod_callerFile_nextAppt": {
+    "message": "Volgende afspraak"
+  },
+  "mod_callerFile_noAppt": {
+    "message": "Geen afspraak gepland"
+  },
+  "mod_callerFile_noFront": {
+    "message": "“Dossier aanmaken” is niet beschikbaar: voeg het adres van de webinterface (oa_front_url) toe onder Technisch › “Adressen wijzigen”."
+  },
+  "mod_callerFile_noStatusText": {
+    "message": "De extensie wordt misschien opnieuw opgestart. Probeer zo dadelijk opnieuw."
+  },
+  "mod_callerFile_noStatusTitle": {
+    "message": "Lumod antwoordt niet"
+  },
+  "mod_callerFile_noneKeys": {
+    "message": "Toetsenbord: R zoeken op naam · N dossier aanmaken · C nummer kopiëren (Shift + C: met landcode)"
+  },
+  "mod_callerFile_noneKeysNoFront": {
+    "message": "Toetsenbord: R zoeken op naam · C nummer kopiëren (Shift + C: met landcode)"
+  },
+  "mod_callerFile_noneText": {
+    "message": "Er is geen patiënt met dit nummer geregistreerd. Misschien ontbreekt het nummer in het dossier: u kunt zoeken in OrthoADVANCE."
+  },
+  "mod_callerFile_noneTitle": {
+    "message": "Geen dossier voor $1"
+  },
+  "mod_callerFile_notifyNoPoste": {
+    "message": "Het VoIP-terugbelverzoek staat aan maar er is geen geldig toestelnummer ingevuld: er wordt niets verstuurd."
+  },
+  "mod_callerFile_notifyOa": {
+    "message": "VoIP-terugbelverzoek naar OrthoADVANCE"
+  },
+  "mod_callerFile_notifyOa_help": {
+    "message": "Stuurt bij elke oproep via de softphone ook één keer, op de achtergrond, het VoIP-terugbelverzoek met het nummer van de beller naar OrthoADVANCE. Er opent niets. Nooit bij een handmatige zoekopdracht. Vereist het toestelnummer hieronder."
+  },
+  "mod_callerFile_offText": {
+    "message": "Er werd niet gezocht. Schakel het opnieuw in om de fiche van de beller te vinden."
+  },
+  "mod_callerFile_open": {
+    "message": "Openen"
+  },
+  "mod_callerFile_openDirect": {
+    "message": "De fiche meteen openen als er maar één dossier is"
+  },
+  "mod_callerFile_openDirect_help": {
+    "message": "Anders wordt de lijst met gevonden dossiers ook bij één resultaat getoond."
+  },
+  "mod_callerFile_openIn": {
+    "message": "De fiche openen in"
+  },
+  "mod_callerFile_openIn_help": {
+    "message": "Waar de patiëntenfiche opent: in plaats van de zoekpagina, of in een nieuw tabblad."
+  },
+  "mod_callerFile_openIn_new": {
+    "message": "Een nieuw tabblad"
+  },
+  "mod_callerFile_openIn_same": {
+    "message": "Dit tabblad"
+  },
+  "mod_callerFile_openSearch": {
+    "message": "Zoekfunctie openen in OrthoADVANCE"
+  },
+  "mod_callerFile_phonePlaceholder": {
+    "message": "+32 470 00 00 00"
+  },
+  "mod_callerFile_popupAll": {
+    "message": "Alle $1 dossiers bekijken in OrthoADVANCE"
+  },
+  "mod_callerFile_popupInvalid": {
+    "message": "Typ een nummer, minstens twee letters van een naam, of een geboortedatum (14/08/2004 of 14082004)."
+  },
+  "mod_callerFile_popupLabel": {
+    "message": "Telefoonnummer, naam of geboortedatum"
+  },
+  "mod_callerFile_popupNext": {
+    "message": "· Afspraak $1"
+  },
+  "mod_callerFile_popupPh": {
+    "message": "Naam, datum of nummer"
+  },
+  "mod_callerFile_popupToday": {
+    "message": "Patiënten van vandaag tonen in het Lumod-venster"
+  },
+  "mod_callerFile_popupToday_help": {
+    "message": "Onder het zoekvak de lijst van patiënten die vandaag verwacht worden, met het uur van de afspraak: één klik opent het dossier. De lijst wordt bij elke opening van het venster in OrthoADVANCE gelezen en nooit bewaard."
+  },
+  "mod_callerFile_queryBadDate": {
+    "message": "Deze geboortedatum bestaat niet: controleer ze (14/08/2004 of 14082004)."
+  },
+  "mod_callerFile_queryError": {
+    "message": "Zoeken is nu niet mogelijk: probeer opnieuw."
+  },
+  "mod_callerFile_queryInvalid": {
+    "message": "Typ minstens twee letters van een naam, of een geboortedatum (09/07/2010)."
+  },
+  "mod_callerFile_queryLabel": {
+    "message": "Zoeken op naam of geboortedatum"
+  },
+  "mod_callerFile_queryLoading": {
+    "message": "Zoeken naar “$1”…"
+  },
+  "mod_callerFile_queryNone": {
+    "message": "Geen dossier voor “$1”."
+  },
+  "mod_callerFile_queryPh": {
+    "message": "Bv. Voorbeeld, Chloé Voorbeeld of 09/07/2010"
+  },
+  "mod_callerFile_querySearch": {
+    "message": "Zoeken"
+  },
+  "mod_callerFile_rawPlus": {
+    "message": "De \"+\" niet-gecodeerd versturen (zoals sommige softphones)"
+  },
+  "mod_callerFile_reactivate": {
+    "message": "Opnieuw inschakelen"
+  },
+  "mod_callerFile_retry": {
+    "message": "Opnieuw proberen"
+  },
+  "mod_callerFile_reuseTab": {
+    "message": "Bij elke oproep"
+  },
+  "mod_callerFile_reuseTab_help": {
+    "message": "Hetzelfde tabblad hergebruiken voorkomt dat fiches zich opstapelen. In beide gevallen blijft alles in uw gewone Chrome-venster (nooit een nieuw venster)."
+  },
+  "mod_callerFile_reuseTab_new": {
+    "message": "Een nieuw tabblad openen"
+  },
+  "mod_callerFile_reuseTab_reuse": {
+    "message": "Hetzelfde tabblad hergebruiken"
+  },
+  "mod_callerFile_signIn": {
+    "message": "Aanmelden bij OrthoADVANCE"
+  },
+  "mod_callerFile_stateArchived": {
+    "message": "Gearchiveerd"
+  },
+  "mod_callerFile_stateClosed": {
+    "message": "Dossier gesloten"
+  },
+  "mod_callerFile_stateOpen": {
+    "message": "Dossier open"
+  },
+  "mod_callerFile_stateTutor": {
+    "message": "Ouder / voogd"
+  },
+  "mod_callerFile_testCallback": {
+    "message": "VoIP-terugbelverzoek testen"
+  },
+  "mod_callerFile_testCallbackBtn": {
+    "message": "Terugbelverzoek testen"
+  },
+  "mod_callerFile_testCallbackLabel": {
+    "message": "Nummer voor de test"
+  },
+  "mod_callerFile_testCallbackRaw": {
+    "message": "Ruw antwoord van OrthoADVANCE"
+  },
+  "mod_callerFile_testCallbackSending": {
+    "message": "Verzenden…"
+  },
+  "mod_callerFile_testCallback_help": {
+    "message": "Verstuurt het verzoek echt met dit nummer: OrthoADVANCE kan een melding tonen voor uw toestel."
+  },
+  "mod_callerFile_testSearch": {
+    "message": "Testen zoals de softphone"
+  },
+  "mod_callerFile_testSearchBtn": {
+    "message": "Zoekopdracht openen"
+  },
+  "mod_callerFile_testSearchLabel": {
+    "message": "Testnummer"
+  },
+  "mod_callerFile_testSearch_help": {
+    "message": "Opent de link zoals de softphone dat zou doen (het VoIP-terugbelverzoek vertrekt dus ook als het aanstaat)."
+  },
+  "mod_callerFile_today": {
+    "message": "Afspraak vandaag"
+  },
+  "mod_callerFile_todayAppt": {
+    "message": "Afspraak vandaag"
+  },
+  "mod_callerFile_todayAt": {
+    "message": "Afspraak vandaag om $1"
+  },
+  "mod_callerFile_todayBanner": {
+    "message": "Afspraak van vandaag tonen op de fiche"
+  },
+  "mod_callerFile_todayBanner_help": {
+    "message": "Wanneer een dossier vanuit de bellerfiche wordt geopend en de patiënt vandaag een afspraak heeft, toont een kleine banner dit op de fiche (“over 20 min”). Nooit als het dossier op een andere manier wordt geopend."
+  },
+  "mod_callerFile_todayClose": {
+    "message": "Sluiten"
+  },
+  "mod_callerFile_todayError": {
+    "message": "De lijst van vandaag is momenteel niet beschikbaar."
+  },
+  "mod_callerFile_todayLoading": {
+    "message": "Afspraken van vandaag laden…"
+  },
+  "mod_callerFile_todayNone": {
+    "message": "Vandaag worden geen patiënten verwacht."
+  },
+  "mod_callerFile_todayNow": {
+    "message": "Vandaag"
+  },
+  "mod_callerFile_todayTitle": {
+    "message": "Patiënten van vandaag"
+  },
+  "mod_copy_action_help": {
+    "message": "Wat deze combinatie kopieert. De datum staat altijd in DD/MM/JJJJ."
+  },
+  "mod_copy_click": {
+    "message": "Klik"
+  },
+  "mod_copy_ctrlShift": {
+    "message": "Ctrl + Shift + klik"
+  },
+  "mod_copy_desc": {
+    "message": "Kleine knop Kopiëren in de patiëntenbalk van OrthoADVANCE en op de keuzepagina van de dossiers: naam, geboortedatum of beide."
+  },
+  "mod_copy_name": {
+    "message": "Patiënt kopiëren"
+  },
+  "mod_copy_shift": {
+    "message": "Shift + klik"
+  },
+  "mod_quickCall_call": {
+    "message": "Bellen"
+  },
+  "mod_quickCall_callTo": {
+    "message": "Bel $1"
+  },
+  "mod_quickCall_calling": {
+    "message": "Bezig met bellen…"
+  },
+  "mod_quickCall_cleanPaste": {
+    "message": "Nummers netjes plakken"
+  },
+  "mod_quickCall_cleanPaste_help": {
+    "message": "Een nummer dat in een leeg telefoonveld van OrthoADVANCE wordt geplakt (Portable, Tél. Domicile, Tél. Travail…) krijgt het juiste formaat: \"+32 470 12 34 56\" of \"0470/12.34.56\" wordt 0470123456. Er wordt niets opgeslagen: u bevestigt het formulier zelf."
+  },
+  "mod_quickCall_cmd": {
+    "message": "Het geselecteerde nummer bellen"
+  },
+  "mod_quickCall_confirm": {
+    "message": "Bevestigen vóór de oproep"
+  },
+  "mod_quickCall_confirmTitle": {
+    "message": "$1 bellen?"
+  },
+  "mod_quickCall_confirm_help": {
+    "message": "Toont een kleine bevestigingsballon bij de knop voordat er gebeld wordt."
+  },
+  "mod_quickCall_copied": {
+    "message": "Gekopieerd: $1"
+  },
+  "mod_quickCall_copyFailed": {
+    "message": "Kopiëren mislukt"
+  },
+  "mod_quickCall_desc": {
+    "message": "Voegt een telefoonknop toe naast de nummers in OrthoADVANCE."
+  },
+  "mod_quickCall_emailCheck": {
+    "message": "Tikfouten in e-mailadressen opsporen (alleen deze computer)"
+  },
+  "mod_quickCall_emailCheck_help": {
+    "message": "Tijdens het typen van een adres in een OrthoADVANCE-fiche, vanaf de eerste letter na “@” (“jean@g”), stelt Lumod de rest voor (“jean@gmail.com”) onder het veld: Tab of een klik aanvaardt het. Een tikfout in het domein (“gmial.com”) wordt ook opgespoord. Instelling alleen voor deze computer, nooit gekopieerd naar andere computers. Er wordt niets bewaard of verzonden."
+  },
+  "mod_quickCall_emailComplete": {
+    "message": "Adres aanvullen (Tab)"
+  },
+  "mod_quickCall_emailFix": {
+    "message": "Adres verbeteren"
+  },
+  "mod_quickCall_emailIgnore": {
+    "message": "Adres behouden zoals getypt"
+  },
+  "mod_quickCall_emailKey": {
+    "message": "Tab"
+  },
+  "mod_quickCall_emailSuggest": {
+    "message": "Bedoelde u $1?"
+  },
+  "mod_quickCall_flagIncomplete": {
+    "message": "Onvolledige nummers signaleren"
+  },
+  "mod_quickCall_flagIncomplete_help": {
+    "message": "Toont een oranje punt naast reeksen cijfers die bijna op een telefoonnummer lijken."
+  },
+  "mod_quickCall_history": {
+    "message": "Oproepgeschiedenis"
+  },
+  "mod_quickCall_historyClear": {
+    "message": "Wissen"
+  },
+  "mod_quickCall_historyClearTitle": {
+    "message": "Geschiedenis wissen"
+  },
+  "mod_quickCall_historyClear_help": {
+    "message": "Verwijdert de lijst met laatst gebelde nummers op deze computer."
+  },
+  "mod_quickCall_historyCleared": {
+    "message": "Geschiedenis gewist"
+  },
+  "mod_quickCall_historyEmpty": {
+    "message": "Geen recente oproepen."
+  },
+  "mod_quickCall_historyHint": {
+    "message": "Klik: opnieuw bellen · Shift + klik: kopiëren"
+  },
+  "mod_quickCall_historyOff": {
+    "message": "Geschiedenis uitgeschakeld."
+  },
+  "mod_quickCall_historyTitle": {
+    "message": "Laatste oproepen"
+  },
+  "mod_quickCall_history_help": {
+    "message": "Onthoudt de laatste 10 gebelde nummers, enkel op deze computer. Ze verschijnen in het menu van Lumod."
+  },
+  "mod_quickCall_incomplete": {
+    "message": "Onvolledig nummer?"
+  },
+  "mod_quickCall_name": {
+    "message": "Snel bellen"
+  },
+  "mod_quickCall_previewHint": {
+    "message": "Klik: bellen · Shift + klik: het nummer kopiëren · Ctrl + Shift + klik: kopiëren met landcode."
+  },
+  "mod_quickCall_previewText": {
+    "message": "Voor een afspraak, bel 0470 00 00 00 of 02 000 00 00."
+  },
+  "mod_quickCall_previewTitle": {
+    "message": "Voorbeeld"
+  },
+  "mod_quickCall_protocol": {
+    "message": "Soort oproepkoppeling"
+  },
+  "mod_quickCall_protocol_callto": {
+    "message": "callto:"
+  },
+  "mod_quickCall_protocol_help": {
+    "message": "Koppeling waarmee de oproep wordt gestart. \"tel:\" past bij de meeste telefonietoepassingen."
+  },
+  "mod_quickCall_protocol_tel": {
+    "message": "tel:"
+  },
+  "mod_quickCall_selectionInvalid": {
+    "message": "De selectie is geen geldig telefoonnummer."
+  },
+  "mod_quickCall_selectionNone": {
+    "message": "Selecteer eerst een telefoonnummer."
+  },
+  "mod_quickCall_shortcut": {
+    "message": "Sneltoets"
+  },
+  "mod_quickCall_shortcutBtn": {
+    "message": "Sneltoets wijzigen"
+  },
+  "mod_quickCall_shortcut_help": {
+    "message": "Alt + Shift + P belt het met de muis geselecteerde nummer in OrthoADVANCE."
+  },
+  "mod_quickCall_size": {
+    "message": "Grootte van de knop"
+  },
+  "mod_quickCall_size_help": {
+    "message": "Grootte van de telefoonknop naast de nummers in OrthoADVANCE."
+  },
+  "mod_quickCall_size_large": {
+    "message": "Groot"
+  },
+  "mod_quickCall_size_normal": {
+    "message": "Normaal"
+  },
+  "mod_quickCall_size_small": {
+    "message": "Klein"
+  },
+  "mod_shortcuts_desc": {
+    "message": "In een patiëntendossier opent Alt + 1 tot 9 rechtstreeks Secretariaat, Klinisch, Afspraken, Betalingen… Alt + 0 toont de lijst."
+  },
+  "mod_shortcuts_helpFoot": {
+    "message": "Werkt in elk patiëntendossier, behalve tijdens het typen in een veld. Esc of een klik om te sluiten."
+  },
+  "mod_shortcuts_helpTitle": {
+    "message": "Sneltoetsen voor het dossier"
+  },
+  "mod_shortcuts_name": {
+    "message": "Sneltoetsen voor het dossier"
+  },
+  "mod_shortcuts_s_clinique": {
+    "message": "Klinisch"
+  },
+  "mod_shortcuts_s_communications": {
+    "message": "Communicatie"
+  },
+  "mod_shortcuts_s_infos": {
+    "message": "Gegevens"
+  },
+  "mod_shortcuts_s_notes": {
+    "message": "Notities"
+  },
+  "mod_shortcuts_s_photos": {
+    "message": "Foto's"
+  },
+  "mod_shortcuts_s_profile": {
+    "message": "Secretariaat"
+  },
+  "mod_shortcuts_s_rdv": {
+    "message": "Afspraken"
+  },
+  "mod_shortcuts_s_reglements": {
+    "message": "Betalingen"
+  },
+  "mod_shortcuts_s_traitements": {
+    "message": "Behandeling"
+  },
+  "mod_vigilance_animation": {
+    "message": "Animatie van de balk"
+  },
+  "mod_vigilance_animation_continuous": {
+    "message": "Doorlopend"
+  },
+  "mod_vigilance_animation_help": {
+    "message": "Een trage puls trekt de aandacht. Ze stopt wanneer de muis over de balk gaat, en wordt nooit afgespeeld als uw systeem vraagt animaties te beperken."
+  },
+  "mod_vigilance_animation_off": {
+    "message": "Geen"
+  },
+  "mod_vigilance_animation_start": {
+    "message": "10 seconden bij het openen"
+  },
+  "mod_vigilance_desc": {
+    "message": "Toont de klinische waarschuwingen die al in OrthoADVANCE staan in het rood, net onder de patiëntenbalk. Zonder waarschuwing wordt niets getoond."
+  },
+  "mod_vigilance_more": {
+    "message": "$1 andere waarschuwingen: $2"
+  },
+  "mod_vigilance_name": {
+    "message": "Klinische waakzaamheid"
+  },
+  "mod_vigilance_open": {
+    "message": "De waarschuwing openen in OrthoADVANCE"
+  },
+  "mod_vigilance_sticky": {
+    "message": "De balk zichtbaar houden tijdens het scrollen"
+  },
+  "mod_vigilance_sticky_help": {
+    "message": "De balk blijft bovenaan het scherm wanneer u in de fiche naar beneden scrolt."
+  },
+  "mod_vigilance_textSize": {
+    "message": "Tekstgrootte"
+  },
+  "mod_vigilance_textSize_help": {
+    "message": "Grootte van de waarschuwingen in de balk."
+  },
+  "mod_vigilance_textSize_large": {
+    "message": "Groot"
+  },
+  "mod_vigilance_textSize_normal": {
+    "message": "Normaal"
+  },
+  "mod_vigilance_title": {
+    "message": "Klinische waakzaamheid"
+  },
+  "mod_vigilance_viewBeta": {
+    "message": "Tonen in de weergave Kliniek bèta"
+  },
+  "mod_vigilance_viewClinique": {
+    "message": "Tonen in de weergave Kliniek"
+  },
+  "mod_vigilance_viewSecretariat": {
+    "message": "Tonen in de weergave Secretariaat"
+  },
+  "mod_vigilance_views_help": {
+    "message": "Weergaven van OrthoADVANCE waar de balk verschijnt. De eigen waarschuwingen van OrthoADVANCE blijven altijd zichtbaar."
+  },
+  "opt_about": {
+    "message": "Over"
+  },
+  "opt_advanced": {
+    "message": "Geavanceerd"
+  },
+  "opt_appearance": {
+    "message": "Weergave"
+  },
+  "opt_export": {
+    "message": "Mijn instellingen exporteren"
+  },
+  "opt_exportBtn": {
+    "message": "Exporteren"
+  },
+  "opt_export_help": {
+    "message": "Bewaart een bestand met uw instellingen en de praktijkadressen (zonder geschiedenis, intern toestelnummer of patiëntgegevens)."
+  },
+  "opt_exported": {
+    "message": "Instellingen geëxporteerd"
+  },
+  "opt_general": {
+    "message": "Algemeen"
+  },
+  "opt_general_intro": {
+    "message": "Hoofdschakelaar en modules van Lumod. Technische instellingen staan onder “Technisch”."
+  },
+  "opt_import": {
+    "message": "Instellingen importeren"
+  },
+  "opt_importBtn": {
+    "message": "Importeren"
+  },
+  "opt_importDone": {
+    "message": "Instellingen geïmporteerd"
+  },
+  "opt_importIgnored_obsolete": {
+    "message": "overbodige instelling, genegeerd"
+  },
+  "opt_importIgnored_removedSites": {
+    "message": "lijst met uitgeschakelde sites genegeerd: Snel bellen werkt nu enkel in OrthoADVANCE"
+  },
+  "opt_importIgnored_tooLong": {
+    "message": "praktijkadressen genegeerd: tekst te lang"
+  },
+  "opt_importIgnored_unknownModule": {
+    "message": "onbekende module, genegeerd"
+  },
+  "opt_importIgnored_useConfigTxt": {
+    "message": "OrthoADVANCE-adressen niet geïmporteerd: stel ze in via Opties › Technisch › „Adressen wijzigen”"
+  },
+  "opt_importInvalid": {
+    "message": "Bestand niet herkend: het is geen instellingenbestand van Lumod of Appel rapide."
+  },
+  "opt_importJson": {
+    "message": "Onleesbaar bestand (ongeldige JSON)."
+  },
+  "opt_importSource_appel_rapide": {
+    "message": "een Appel rapide-bestand (omgezet)"
+  },
+  "opt_importSource_fiche_appelant": {
+    "message": "Fiche appelant-instellingen (omgezet)"
+  },
+  "opt_importSource_lumod": {
+    "message": "een Lumod-bestand"
+  },
+  "opt_import_help": {
+    "message": "Accepteert een bestand geëxporteerd door Lumod (instellingen en praktijkadressen; het toestelnummer van deze computer blijft behouden), of door de vroegere extensie Appel rapide (automatisch omgezet)."
+  },
+  "opt_imported": {
+    "message": "Instellingen geïmporteerd uit $1."
+  },
+  "opt_modLumodOff": {
+    "message": "Lumod is uitgeschakeld (tabblad Algemeen): deze module werkt momenteel niet."
+  },
+  "opt_modules": {
+    "message": "Modules"
+  },
+  "opt_navLabel": {
+    "message": "Onderdelen van de opties"
+  },
+  "opt_pageTitle": {
+    "message": "Lumod — Opties"
+  },
+  "opt_privacy": {
+    "message": "Privacy en juridische vermeldingen"
+  },
+  "opt_privacyOnline": {
+    "message": "Privacybeleid online"
+  },
+  "opt_readLegal": {
+    "message": "Volledige tekst lezen"
+  },
+  "opt_resetModule": {
+    "message": "Standaardwaarden herstellen"
+  },
+  "opt_settings": {
+    "message": "Instellingen"
+  },
+  "opt_technical": {
+    "message": "Technisch"
+  },
+  "opt_technical_intro": {
+    "message": "Adressen van de praktijk, test- en probleemoplossingshulpmiddelen. Normaal hoeft hier niets te veranderen."
+  },
+  "opt_tools": {
+    "message": "Hulpmiddelen"
+  },
+  "opt_transfer": {
+    "message": "Importeren / Exporteren"
+  },
+  "popup_about": {
+    "message": "Over"
+  },
+  "popup_offNote": {
+    "message": "Geen enkele module werkt. Gebruik de schakelaar bovenaan om het opnieuw in te schakelen."
+  },
+  "popup_options": {
+    "message": "Opties"
+  },
+  "popup_paused": {
+    "message": "Gepauzeerd"
+  },
+  "popup_privacy": {
+    "message": "Privacy"
+  },
+  "popup_setupInvalid": {
+    "message": "Een OrthoADVANCE-adres bevat een fout."
+  },
+  "popup_setupText": {
+    "message": "Vul de OrthoADVANCE-adressen van de praktijk in om te beginnen."
+  },
+  "popup_status_active": {
+    "message": "Lumod is actief"
+  },
+  "popup_status_none": {
+    "message": "Geen actieve module"
+  },
+  "popup_status_off": {
+    "message": "Lumod is uitgeschakeld"
+  },
+  "popup_status_setup": {
+    "message": "Configuratie vereist"
+  },
+  "privacy_short1": {
+    "message": "Lumod werkt enkel in uw browser: niets wordt naar de uitgever of naar derden verstuurd."
+  },
+  "privacy_short2": {
+    "message": "De enige netwerkverzoeken gaan naar OrthoADVANCE, met de reeds geopende sessie van de gebruiker."
+  },
+  "privacy_short3": {
+    "message": "Instellingen en praktijkadressen worden in Chrome opgeslagen en, als Chrome-synchronisatie aan staat, gekopieerd naar computers met hetzelfde Google-account. Het interne toestelnummer en de oproepgeschiedenis blijven op deze computer; de geschiedenis kan altijd gewist worden."
+  },
+  "privacy_short4": {
+    "message": "Geen cookies gelezen, geen telemetrie, geen reclame. Er worden geen patiëntgegevens opgeslagen of gesynchroniseerd."
+  },
+  "privacy_short5": {
+    "message": "Naam, geboortedatum en klinische waarschuwingen van de patiënt worden enkel op het scherm gelezen wanneer u ze nodig hebt (knop Kopiëren, waarschuwingsbalk), net als een nummer dat in een telefoonveld wordt geplakt als “Netjes plakken” aan staat: nooit opgeslagen, nooit gelogd, nooit verstuurd."
+  },
+  "privacy_short6": {
+    "message": "De probleemoplossingsdiagnose is geanonimiseerd (alleen de paginastructuur, elke letter vervangen) en gaat enkel naar uw klembord."
+  }
+}

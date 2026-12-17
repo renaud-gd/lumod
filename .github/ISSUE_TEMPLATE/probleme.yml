@@ -1,0 +1,34 @@
+name: Signaler un problème
+description: Quelque chose ne fonctionne pas comme prévu dans Lumod.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "⚠️ N'écrivez **aucune donnée de patient** (nom, date de naissance, numéro, capture d'un dossier réel). Une faille de sécurité ? Voir SECURITY.md, pas de ticket public."
+  - type: input
+    id: version
+    attributes:
+      label: Version de Lumod
+      description: Options › À propos
+      placeholder: "4.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Ce que vous faisiez
+      placeholder: "1. J'ouvre… 2. Je clique sur…"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ce que vous attendiez, et ce qui s'est passé
+    validations:
+      required: true
+  - type: textarea
+    id: diag
+    attributes:
+      label: Diagnostic anonymisé (facultatif)
+      description: Options › Technique › « Copier un diagnostic de la page ». Il ne contient aucune donnée de patient.
+      render: text
